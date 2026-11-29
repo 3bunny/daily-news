@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "grade": "A",
+  "note": "A strong edition with 1 standout item(s).",
+  "counts": {
+    "military": 1,
+    "business": 5,
+    "diamonds": 4,
+    "crypto": 5,
+    "economics": 3
+  },
+  "wow": 1,
+  "source_suggestions": [
+    "Military & Defense Technology: Defense News -> https://www.defensenews.com/arc/outboundfeeds/rss/category/defense-news-top-stories/",
+    "Military & Defense Technology: Breaking Defense -> https://breakingdefense.com/feed/",
+    "Military & Defense Technology: Defense One -> https://www.defenseone.com/rss/"
+  ],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 9,
+    "fail": 4,
+    "last_error": "HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'"
+  }
+}
