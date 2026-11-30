@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "grade": "A-",
+  "note": "Today's briefing is strong, featuring genuinely groundbreaking developments in medical science, space exploration, and military technology. The emerging concerns around AI's impact on cryptography also highlight a critical, evolving story.",
+  "counts": {
+    "military": 2,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 4
+  },
+  "wow": 3,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 11,
+    "fail": 1,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=1269): Unterminated string starting at: line 29 column 18 (char 1162)"
+  }
+}
