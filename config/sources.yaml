@@ -56,3 +56,5 @@ auto_added:
   feeds:
   - https://www.ft.com/world-economy?format=rss
   - https://www.ft.com/world-economy?format=rss
+  - https://www.ft.com/global-economy?format=rss
+  - https://feeds.bloomberg.com/economics/news.rss
