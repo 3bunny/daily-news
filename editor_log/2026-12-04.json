@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "grade": "A",
-  "note": "Today's briefing delivers exceptionally high-impact developments, highlighted by major aerospace breakthroughs, cutting-edge military hardware tests, and critical advancements in quantum cryptography and AI security.",
+  "note": "Today's briefing delivers exceptionally high-impact updates, led by groundbreaking aerospace developments, major defense tech contracts, and a dominant crypto-wide pivot toward post-quantum security.",
   "counts": {
     "military": 5,
     "business": 5,
@@ -9,7 +9,7 @@
     "crypto": 5,
     "economics": 5
   },
-  "wow": 11,
+  "wow": 8,
   "source_suggestions": [],
   "sources_added": [],
   "used_llm": true,
@@ -19,8 +19,8 @@
     "detail": "Gemini responded correctly."
   },
   "gemini_calls": {
-    "ok": 10,
-    "fail": 2,
+    "ok": 5,
+    "fail": 7,
     "last_error": "HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'"
   }
 }
