@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "grade": "A",
+  "note": "Today's briefing features high-impact developments, led by groundbreaking autonomous aviation milestones and major geopolitical security revelations. The heavy concentration of high-scoring AI funding rounds and novel military tech ensures a remarkably compelling news cycle.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 2
+  },
+  "wow": 5,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 12,
+    "fail": 0,
+    "last_error": null
+  }
+}
