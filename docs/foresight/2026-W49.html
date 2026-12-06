@@ -1,0 +1,136 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Foresight — Week of December 06, 2026</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --paper:#f7f3ea; --ink:#1c1a17; --muted:#6b6358; --rule:#d8cfbf;
+  --accent:#8a1f1f; --accent2:#2a3d54; --pill:#efe8da; --wow:#b8860b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;line-height:1.6;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:32px 22px 80px}
+a{color:inherit}
+/* Masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding-bottom:14px}
+.masthead h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;
+  letter-spacing:.04em;margin:.1em 0;font-size:clamp(34px,7vw,58px);line-height:1}
+.tagline{font-style:italic;color:var(--muted);font-size:15px;margin-top:6px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+  margin-top:12px}
+/* Editor's note */
+.ednote{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent);
+  padding:14px 18px;margin:26px 0;border-radius:3px}
+.ednote .lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);
+  font-family:Helvetica,Arial,sans-serif;font-weight:700}
+.ednote .grade{float:right;font-family:'Playfair Display',Georgia,serif;font-weight:900;
+  font-size:34px;line-height:1;color:var(--accent)}
+.ednote p{margin:.4em 0 0;font-style:italic}
+/* Sections */
+.section{margin-top:40px}
+.section-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);
+  padding-bottom:6px}
+.section-head h2{font-family:'Playfair Display',Georgia,serif;margin:0;font-size:25px;font-weight:800}
+.section-head .blurb{color:var(--muted);font-style:italic;font-size:13.5px}
+.section.lead .section-head h2{color:var(--accent)}
+/* Stories */
+.story{padding:20px 0;border-bottom:1px solid var(--rule)}
+.story:last-child{border-bottom:none}
+.story h3{margin:0 0 6px;font-size:20px;line-height:1.3;font-weight:700}
+.story h3 a{text-decoration:none}
+.story h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.meta{font-size:12px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.pill{background:var(--pill);border:1px solid var(--rule);border-radius:20px;
+  padding:2px 10px;letter-spacing:.04em}
+.wow{background:var(--wow);color:#fff;border-color:var(--wow);font-weight:700}
+.story p{margin:0;font-size:16.5px}
+.empty{color:var(--muted);font-style:italic;padding:14px 0}
+/* Footer / nav */
+.foot{margin-top:54px;border-top:3px double var(--ink);padding-top:16px;
+  font-size:13px;color:var(--muted);text-align:center}
+.foot a{color:var(--accent2);font-weight:700}
+.archive-list{list-style:none;padding:0}
+.archive-list li{border-bottom:1px solid var(--rule);padding:12px 2px}
+.archive-list a{text-decoration:none;font-size:18px;font-weight:700}
+.archive-list .g{float:right;color:var(--accent);font-weight:700}
+@media print{body{background:#fff}.foot a{color:#000}}
+/* Foresight (embedded in daily paper + standalone pages) */
+.fs-section{margin-top:50px}
+.fs-section .section-head h2{color:var(--accent2)}
+.fs-intro{font-size:17px;font-style:italic;color:var(--muted);margin:18px 0 8px}
+.dive{margin-top:34px;border-top:1px solid var(--rule);padding-top:16px}
+.dive h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;margin:0 0 8px;color:var(--accent2)}
+.dive .happened{font-size:16.5px;margin:0 0 14px}
+.block{margin:13px 0}
+.block .h{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;
+  font-family:Helvetica,Arial,sans-serif;color:var(--accent);margin-bottom:6px}
+.kv{margin:5px 0;font-size:15.5px}
+.kv b{color:var(--ink)}
+.spill{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent2);
+  padding:10px 14px;border-radius:3px;font-size:15.5px}
+.watch{margin:0;padding-left:18px}
+.watch li{margin:5px 0;font-size:15.5px}
+.disclaimer{margin-top:24px;font-size:12.5px;color:var(--muted);font-style:italic;
+  border-top:1px solid var(--rule);padding-top:12px}
+.fs-more{margin-top:18px;font-size:13px}
+.fs-more a{color:var(--accent2);font-weight:700}
+/* Read more */
+details.readmore-d{margin-top:10px}
+details.readmore-d summary{cursor:pointer;list-style:none;font-family:Helvetica,Arial,sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent2)}
+details.readmore-d summary::-webkit-details-marker{display:none}
+details.readmore-d summary::after{content:" B8"}
+details.readmore-d[open] summary::after{content:" BE"}
+.readmore{margin-top:8px;font-size:15.5px;color:var(--ink)}
+/* Bionic reading toggle */
+#bionic-toggle{position:fixed;right:14px;bottom:14px;z-index:60;font-family:Helvetica,Arial,sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.04em;background:var(--accent2);color:#fff;border:none;
+  border-radius:20px;padding:9px 15px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25);opacity:.85}
+#bionic-toggle:hover{opacity:1}
+@media print{#bionic-toggle{display:none}}
+/* Top Ten Today */
+.topten{margin:26px 0 8px;background:#fff;border:1px solid var(--rule);border-radius:4px;padding:16px 18px 12px}
+.topten h2{font-family:'Playfair Display',Georgia,serif;font-size:21px;margin:0;color:var(--accent)}
+.topten .sub{font-size:12px;color:var(--muted);font-style:italic;margin:2px 0 10px}
+.topten ol{margin:0;padding:0;list-style:none;counter-reset:tt}
+.topten li{counter-increment:tt;display:flex;gap:9px;align-items:baseline;
+  padding:7px 0;border-bottom:1px dotted var(--rule)}
+.topten li:last-child{border-bottom:none}
+.topten li::before{content:counter(tt);font-family:'Playfair Display',Georgia,serif;
+  font-weight:900;color:var(--accent);min-width:20px;font-size:15px}
+.topten a{font-weight:700;text-decoration:none;font-size:15.5px;flex:1}
+.topten a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.tt-grade{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;color:#fff;
+  background:var(--accent2);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.tt-tag{font-family:Helvetica,Arial,sans-serif;font-size:10px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--muted);background:var(--pill);border:1px solid var(--rule);
+  border-radius:20px;padding:1px 8px;white-space:nowrap}
+.pill.tag{background:#edf0f7;border-color:#cfd8ea;color:var(--accent2)}
+</style></head><body><div class='wrap'><header class='masthead'><h1>FORESIGHT</h1><div class='tagline'>Weekly dual-use technology briefing — what the military builds today, the world uses tomorrow</div><div class='dateline'><span>Seoul · Week of December 06, 2026</span><span><a href='../index.html'>← Daily paper</a></span></div></header><p class='fs-intro'>This week&#x27;s technological advancements highlight significant strides in uncrewed maritime systems, space-based defense capabilities, and advanced robotics. Innovations ranging from modular drone ships to space interceptors and AI-powered factories demonstrate a continued push toward automated and modular engineering.</p><div class='dive'><h2>Sailing the Unseen Seas: How Military Marine Drones Are Transforming Our Ocean Future</h2><p class='happened'>Naval forces globally are rapidly adopting uncrewed and autonomous maritime systems—ranging from modular robotic arsenal ships to specialized drone carriers. These unmanned vessels use advanced sensors and artificial intelligence (AI, software that enables machines to perform tasks typically requiring human intelligence) to conduct complex underwater missions without risking human lives. Originally driven by military necessity, this surge in robotic seafaring mirrors the history of technologies like GPS and the internet, which inevitably transition into powerful commercial tools.</p><div class='block'><div class='h'>Enabling technologies</div><div class='kv'><b>Autonomous Navigation AI</b> — Algorithms that allow ships to steer, avoid obstacles, and complete missions at sea without human hands on the wheel.</div><div class='kv'><b>Modular Payload Systems</b> — Interchangeable cargo designs that let a single vessel quickly swap between weapons, sensors, or cargo containers depending on the mission.</div><div class='kv'><b>Acoustic and Subsea Sensors</b> — Advanced sonar and imaging tech used to map the ocean floor, detect underwater hazards, and monitor marine environments.</div></div><div class='block'><div class='h'>Pioneers &amp; players</div><div class='kv'><b>Kership</b> — French shipbuilder that unveiled the SV70 DC drone carrier, adapting military support vessels into dedicated motherships for marine robotics.</div><div class='kv'><b>Thales</b> — Defense and technology contractor building advanced shore operation centers and autonomous mine warfare systems for naval flotillas.</div></div><div class='block'><div class='h'>Commercial spillover forecast</div><div class='spill'>Much like GPS started in the military before powering smartphone maps, marine drone tech is expected to reach widespread commercial use over the next 5 to 10 years. Expect these autonomous vessels to revolutionize offshore wind farm maintenance, commercial fishing management, deep-sea scientific research, and automated cargo shipping.</div></div><div class='block'><div class='h'>Watchlist (informational)</div><ul class='watch'><li><b>Autonomous Cargo Shipping Startups</b> — Companies applying military-grade self-driving tech to commercial freight ships to reduce shipping costs and human error.</li><li><b>Subsea Infrastructure Monitoring Firms</b> — Commercial entities using drone motherships to inspect and protect vital underwater internet cables and pipelines.</li></ul></div></div><div class='dive'><h2>From the Heavens to Earth: The Dual-Use Potential of Space-Based Interceptors</h2><p class='happened'>Recent military disclosures reveal that China conducted a test of a space-based interceptor, a satellite capable of firing a projectile to destroy incoming missiles from orbit. This escalation in the weaponization of space highlights a profound shift in strategic defense, moving missile interception entirely off the Earth&#x27;s surface. While born from geopolitical rivalry, the underlying engineering required to orchestrate ultra-precise tracking and kinetic maneuvers in the vacuum of space has massive implications for civilian industries.</p><div class='block'><div class='h'>Enabling technologies</div><div class='kv'><b>Kinetic Interception</b> — The technology of hitting a bullet with a bullet using pure physics and extreme velocity, rather than explosives, which translates into hyper-precise targeting.</div><div class='kv'><b>Orbital Maneuverability</b> — Advanced propulsion and micro-thrusters that allow satellites to dynamically alter their orbits in real-time to intercept fast-moving targets.</div><div class='kv'><b>Low-Latency Space Tracking</b> — A dense network of sensors that can instantly detect, process, and track high-speed objects globally.</div></div><div class='block'><div class='h'>Pioneers &amp; players</div><div class='kv'><b>Adm. Sam Paparo</b> — U.S. Indo-Pacific Commander who publicly highlighted the strategic implications of the recent Chinese test.</div><div class='kv'><b>Global Defense Agencies</b> — Military research branches in the U.S. and China driving the miniaturization of sensors and orbital guidance systems.</div></div><div class='block'><div class='h'>Commercial spillover forecast</div><div class='spill'>Just as GPS and the internet migrated from Cold War military projects into everyday consumer infrastructure, the extreme tracking, rapid-response computing, and autonomous orbital maneuvering developed for space defense will likely commercialize within the next 10 to 20 years. This technology will form the backbone of commercial space traffic management, planetary defense against asteroid impacts, and ultra-precise orbital logistics required for a booming space economy.</div></div><div class='block'><div class='h'>Watchlist (informational)</div><ul class='watch'><li><b>Space Traffic Management Startups</b> — Companies building collision-avoidance systems for the increasingly crowded low-Earth orbit.</li><li><b>Planetary Defense Initiatives</b> — Commercial and government projects focused on deflecting space rocks using kinetic impactors.</li><li><b>Advanced Optical Sensor Manufacturers</b> — Firms developing high-speed, high-resolution cameras capable of tracking micro-objects in deep space.</li></ul></div></div><div class='dive'><h2>From Cruise Missiles to Heavy Lifting: The Dual-Use Evolution of Advanced Robotics</h2><p class='happened'>Defense tech companies are rapidly deploying AI-powered automated manufacturing and wearable physical assistance systems originally designed for military supply chains. Machina is building a new automated robotics factory in Alabama to produce components for precision weapons like cruise missiles, while exoskeleton makers like Edgerun are finalizing sales of robotic walking-assist gear to military forces. These developments highlight how hardware engineered for extreme battlefield demands is maturing into commercial-grade automation and labor support.</p><div class='block'><div class='h'>Enabling technologies</div><div class='kv'><b>Artificial Intelligence (AI)</b> — Computer algorithms that allow machines to learn from data and make decisions, enabling factory robots to dynamically adapt manufacturing processes without constant human reprogramming.</div><div class='kv'><b>Powered Exoskeletons</b> — Wearable robotic frames equipped with electric motors that amplify human strength and endurance, functioning essentially like an &#x27;e-bike&#x27; for walking and heavy lifting.</div></div><div class='block'><div class='h'>Pioneers &amp; players</div><div class='kv'><b>Ed Mehr</b> — CEO of Machina, leading the establishment of AI-powered robotics factories for defense and precision manufacturing.</div><div class='kv'><b>Edgerun Leadership</b> — Pioneering the commercialization and military deployment of hip-mounted walking-assistance exoskeletons to combat fatigue.</div></div><div class='block'><div class='h'>Commercial spillover forecast</div><div class='spill'>Just as the internet and GPS transitioned from military roots to everyday consumer and industrial staples, battlefield robotics and AI manufacturing are poised to cross over into the commercial mainstream. Within 3 to 7 years, expect to see the AI-driven manufacturing techniques pioneered in defense facilities streamline civilian supply chains, while affordable exoskeletons transition from soldiers to logistics workers, warehouse staff, and eventually aging consumers needing mobility assistance.</div></div><div class='block'><div class='h'>Watchlist (informational)</div><ul class='watch'><li><b>Machina</b> — Watch how their Huntsville AI-powered factory scales and whether their automated manufacturing techniques successfully adapt to civilian industrial goods.</li><li><b>Edgerun</b> — Monitor their transition from military trials in Ukraine and the US to commercial logistics, construction, and healthcare markets.</li></ul></div></div><div class='disclaimer'>The watchlist is informational only and not financial advice.</div><div class='foot'><a href='index.html'>Past Foresight reports →</a></div></div>
+<script>
+(function(){
+  var SEL='.story p, .readmore, .fs-intro, .dive .happened, .spill';
+  var KEY='bionicOn';
+  function bw(w){var m=w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9]+)([\s\S]*)$/);if(!m)return w;
+    var n=Math.max(1,Math.round(m[2].length*0.45));
+    return m[1]+'<b>'+m[2].slice(0,n)+'</b>'+m[2].slice(n)+m[3];}
+  function apply(){document.querySelectorAll(SEL).forEach(function(el){
+    if(el.dataset.bd)return; el.dataset.bd='1'; el.dataset.orig=el.innerHTML;
+    var wk=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),ns=[];
+    while(wk.nextNode())ns.push(wk.currentNode);
+    ns.forEach(function(t){ if(!t.nodeValue.trim())return;
+      var sp=document.createElement('span');
+      sp.innerHTML=t.nodeValue.split(/(\s+)/).map(function(tok){return tok.trim()?bw(tok):tok;}).join('');
+      t.parentNode.replaceChild(sp,t);});
+  });}
+  function unapply(){document.querySelectorAll(SEL).forEach(function(el){
+    if(el.dataset.orig!==undefined){el.innerHTML=el.dataset.orig;delete el.dataset.bd;delete el.dataset.orig;}});}
+  var on; try{var v=localStorage.getItem(KEY); on=(v===null)?true:(v==='1');}catch(e){on=true;}
+  var btn=document.createElement('button'); btn.id='bionic-toggle';
+  function render(){ if(on)apply(); else unapply(); btn.textContent='\u26A1 Faster reading: '+(on?'ON':'OFF'); }
+  btn.onclick=function(){on=!on; try{localStorage.setItem(KEY,on?'1':'0');}catch(e){} render();};
+  if(document.readyState!=='loading'){document.body.appendChild(btn);render();}
+  else document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(btn);render();});
+})();
+</script>
+</body></html>

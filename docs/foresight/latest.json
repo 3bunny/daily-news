@@ -1,119 +1,131 @@
 {
-  "intro": "A plain roundup of the week's notable military and business technology (full analysis was unavailable this run).",
+  "intro": "This week's technological advancements highlight significant strides in uncrewed maritime systems, space-based defense capabilities, and advanced robotics. Innovations ranging from modular drone ships to space interceptors and AI-powered factories demonstrate a continued push toward automated and modular engineering.",
   "deep_dives": [
     {
-      "title": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
-      "what_happened": "The deployment of an IL-38 maritime patrol aircraft to search for the mothership is part of a larger Russian effort to protect its growing interests in Libya. The post Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report appeared first on TWZ .",
-      "enabling_tech": [],
-      "pioneers": [
+      "title": "Sailing the Unseen Seas: How Military Marine Drones Are Transforming Our Ocean Future",
+      "what_happened": "Naval forces globally are rapidly adopting uncrewed and autonomous maritime systems—ranging from modular robotic arsenal ships to specialized drone carriers. These unmanned vessels use advanced sensors and artificial intelligence (AI, software that enables machines to perform tasks typically requiring human intelligence) to conduct complex underwater missions without risking human lives. Originally driven by military necessity, this surge in robotic seafaring mirrors the history of technologies like GPS and the internet, which inevitably transition into powerful commercial tools.",
+      "enabling_tech": [
         {
-          "name": "TWZ",
-          "role": "reporting outlet"
+          "name": "Autonomous Navigation AI",
+          "why": "Algorithms that allow ships to steer, avoid obstacles, and complete missions at sea without human hands on the wheel."
+        },
+        {
+          "name": "Modular Payload Systems",
+          "why": "Interchangeable cargo designs that let a single vessel quickly swap between weapons, sensors, or cargo containers depending on the mission."
+        },
+        {
+          "name": "Acoustic and Subsea Sensors",
+          "why": "Advanced sonar and imaging tech used to map the ocean floor, detect underwater hazards, and monitor marine environments."
         }
       ],
-      "spillover": "",
-      "watchlist": []
+      "pioneers": [
+        {
+          "name": "Kership",
+          "role": "French shipbuilder that unveiled the SV70 DC drone carrier, adapting military support vessels into dedicated motherships for marine robotics."
+        },
+        {
+          "name": "Thales",
+          "role": "Defense and technology contractor building advanced shore operation centers and autonomous mine warfare systems for naval flotillas."
+        }
+      ],
+      "spillover": "Much like GPS started in the military before powering smartphone maps, marine drone tech is expected to reach widespread commercial use over the next 5 to 10 years. Expect these autonomous vessels to revolutionize offshore wind farm maintenance, commercial fishing management, deep-sea scientific research, and automated cargo shipping.",
+      "watchlist": [
+        {
+          "name": "Autonomous Cargo Shipping Startups",
+          "note": "Companies applying military-grade self-driving tech to commercial freight ships to reduce shipping costs and human error."
+        },
+        {
+          "name": "Subsea Infrastructure Monitoring Firms",
+          "note": "Commercial entities using drone motherships to inspect and protect vital underwater internet cables and pipelines."
+        }
+      ]
     },
     {
-      "title": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
-      "what_happened": "European defence firm Stark has unveiled the Vanta 24 USV to help NATO navies protect Baltic undersea infrastructure, escort ships, and track shadow fleets. The post Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security appeared first on Naval News .",
-      "enabling_tech": [],
-      "pioneers": [
+      "title": "From the Heavens to Earth: The Dual-Use Potential of Space-Based Interceptors",
+      "what_happened": "Recent military disclosures reveal that China conducted a test of a space-based interceptor, a satellite capable of firing a projectile to destroy incoming missiles from orbit. This escalation in the weaponization of space highlights a profound shift in strategic defense, moving missile interception entirely off the Earth's surface. While born from geopolitical rivalry, the underlying engineering required to orchestrate ultra-precise tracking and kinetic maneuvers in the vacuum of space has massive implications for civilian industries.",
+      "enabling_tech": [
         {
-          "name": "Naval News",
-          "role": "reporting outlet"
+          "name": "Kinetic Interception",
+          "why": "The technology of hitting a bullet with a bullet using pure physics and extreme velocity, rather than explosives, which translates into hyper-precise targeting."
+        },
+        {
+          "name": "Orbital Maneuverability",
+          "why": "Advanced propulsion and micro-thrusters that allow satellites to dynamically alter their orbits in real-time to intercept fast-moving targets."
+        },
+        {
+          "name": "Low-Latency Space Tracking",
+          "why": "A dense network of sensors that can instantly detect, process, and track high-speed objects globally."
         }
       ],
-      "spillover": "",
-      "watchlist": []
+      "pioneers": [
+        {
+          "name": "Adm. Sam Paparo",
+          "role": "U.S. Indo-Pacific Commander who publicly highlighted the strategic implications of the recent Chinese test."
+        },
+        {
+          "name": "Global Defense Agencies",
+          "role": "Military research branches in the U.S. and China driving the miniaturization of sensors and orbital guidance systems."
+        }
+      ],
+      "spillover": "Just as GPS and the internet migrated from Cold War military projects into everyday consumer infrastructure, the extreme tracking, rapid-response computing, and autonomous orbital maneuvering developed for space defense will likely commercialize within the next 10 to 20 years. This technology will form the backbone of commercial space traffic management, planetary defense against asteroid impacts, and ultra-precise orbital logistics required for a booming space economy.",
+      "watchlist": [
+        {
+          "name": "Space Traffic Management Startups",
+          "note": "Companies building collision-avoidance systems for the increasingly crowded low-Earth orbit."
+        },
+        {
+          "name": "Planetary Defense Initiatives",
+          "note": "Commercial and government projects focused on deflecting space rocks using kinetic impactors."
+        },
+        {
+          "name": "Advanced Optical Sensor Manufacturers",
+          "note": "Firms developing high-speed, high-resolution cameras capable of tracking micro-objects in deep space."
+        }
+      ]
     },
     {
-      "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
-      "what_happened": "Leftovers, more leftovers. The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ .",
-      "enabling_tech": [],
-      "pioneers": [
+      "title": "From Cruise Missiles to Heavy Lifting: The Dual-Use Evolution of Advanced Robotics",
+      "what_happened": "Defense tech companies are rapidly deploying AI-powered automated manufacturing and wearable physical assistance systems originally designed for military supply chains. Machina is building a new automated robotics factory in Alabama to produce components for precision weapons like cruise missiles, while exoskeleton makers like Edgerun are finalizing sales of robotic walking-assist gear to military forces. These developments highlight how hardware engineered for extreme battlefield demands is maturing into commercial-grade automation and labor support.",
+      "enabling_tech": [
         {
-          "name": "TWZ",
-          "role": "reporting outlet"
+          "name": "Artificial Intelligence (AI)",
+          "why": "Computer algorithms that allow machines to learn from data and make decisions, enabling factory robots to dynamically adapt manufacturing processes without constant human reprogramming."
+        },
+        {
+          "name": "Powered Exoskeletons",
+          "why": "Wearable robotic frames equipped with electric motors that amplify human strength and endurance, functioning essentially like an 'e-bike' for walking and heavy lifting."
         }
       ],
-      "spillover": "",
-      "watchlist": []
-    },
-    {
-      "title": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)",
-      "what_happened": "It's a mystery why these AIM-9Xs have emerged now, but work has continued on F-35-specific versions with reduced radar reflectivity. The post Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated) appeared first on TWZ .",
-      "enabling_tech": [],
       "pioneers": [
         {
-          "name": "TWZ",
-          "role": "reporting outlet"
-        }
-      ],
-      "spillover": "",
-      "watchlist": []
-    },
-    {
-      "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
-      "what_happened": "The joint procurement by Finland, Lithuania, the Netherlands, Norway and Sweden is expressly linked to the threat from Russia.",
-      "enabling_tech": [],
-      "pioneers": [
+          "name": "Ed Mehr",
+          "role": "CEO of Machina, leading the establishment of AI-powered robotics factories for defense and precision manufacturing."
+        },
         {
-          "name": "Breaking Defense",
-          "role": "reporting outlet"
+          "name": "Edgerun Leadership",
+          "role": "Pioneering the commercialization and military deployment of hip-mounted walking-assistance exoskeletons to combat fatigue."
         }
       ],
-      "spillover": "",
-      "watchlist": []
-    },
-    {
-      "title": "Europe Bets Big On CV90 Armored Fighting Vehicle",
-      "what_happened": "Five European NATO allies are ordering more than 400 CV90 infantry fighting vehicles together in a $6-billion deal. The post Europe Bets Big On CV90 Armored Fighting Vehicle appeared first on TWZ .",
-      "enabling_tech": [],
-      "pioneers": [
+      "spillover": "Just as the internet and GPS transitioned from military roots to everyday consumer and industrial staples, battlefield robotics and AI manufacturing are poised to cross over into the commercial mainstream. Within 3 to 7 years, expect to see the AI-driven manufacturing techniques pioneered in defense facilities streamline civilian supply chains, while affordable exoskeletons transition from soldiers to logistics workers, warehouse staff, and eventually aging consumers needing mobility assistance.",
+      "watchlist": [
         {
-          "name": "TWZ",
-          "role": "reporting outlet"
-        }
-      ],
-      "spillover": "",
-      "watchlist": []
-    },
-    {
-      "title": "Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt",
-      "what_happened": "We are releasing a new variant of our hugely popular Silent Night T-shirt, along with three other reissued shirts in new colors for the holidays! The post Sneak Down The Chimney Undetected In This Newly Upgraded Very Stealthy Christmas Tree T-Shirt appeared first on TWZ .",
-      "enabling_tech": [],
-      "pioneers": [
+          "name": "Machina",
+          "note": "Watch how their Huntsville AI-powered factory scales and whether their automated manufacturing techniques successfully adapt to civilian industrial goods."
+        },
         {
-          "name": "TWZ",
-          "role": "reporting outlet"
+          "name": "Edgerun",
+          "note": "Monitor their transition from military trials in Ukraine and the US to commercial logistics, construction, and healthcare markets."
         }
-      ],
-      "spillover": "",
-      "watchlist": []
-    },
-    {
-      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
-      "what_happened": "Hackers have reportedly breached the service's flagship cloud computing platform, in a development that could jeopardize a vast swathe of tactical, personnel and logistics data.",
-      "enabling_tech": [],
-      "pioneers": [
-        {
-          "name": "Defense News",
-          "role": "reporting outlet"
-        }
-      ],
-      "spillover": "",
-      "watchlist": []
+      ]
     }
   ],
   "disclaimer": "The watchlist is informational only and not financial advice.",
-  "_fallback_reason": "theme selection failed",
   "_diagnostics": {
     "key_present": true,
     "corpus": 40,
     "steps": [
       {
-        "select": "HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'"
+        "select": "ok"
       }
     ]
   }
