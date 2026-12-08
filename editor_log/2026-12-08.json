@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "grade": "A",
+  "note": "Today's briefing features high-impact developments across the board, highlighted by major post-quantum security shifts in crypto and massive funding rounds in tech and aerospace.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 5
+  },
+  "wow": 4,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 10,
+    "fail": 2,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=32147): Expecting property name enclosed in double quotes: line 692 column 16 (char 32147)"
+  }
+}
