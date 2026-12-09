@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "grade": "A+",
+  "note": "Today's briefing features extraordinary developments across the board, highlighted by groundbreaking leaps in quantum-safe crypto, autonomous military systems, and profound AI governance warnings. It is a masterclass in high-impact global intelligence.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 5
+  },
+  "wow": 5,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 11,
+    "fail": 1,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=37410): Unterminated string starting at: line 1 column 37333 (char 37332)"
+  }
+}
