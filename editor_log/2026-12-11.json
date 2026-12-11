@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "grade": "A",
+  "note": "Today's briefing is exceptionally strong, packed with groundbreaking developments in AI warfare, autonomous systems, and post-quantum tech. It's a high-impact edition featuring crucial leaps across defense and emerging tech.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 5
+  },
+  "wow": 10,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 9,
+    "fail": 3,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=33975): Unterminated string starting at: line 717 column 7 (char 33969)"
+  }
+}
