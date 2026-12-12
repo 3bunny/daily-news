@@ -1,0 +1,222 @@
+[
+  {
+    "topic": "military",
+    "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+    "source": "Defense News",
+    "published": "2026-12-12T00:37:12+09:00",
+    "summary": "Lockheed Martin has successfully demonstrated a single operator controlling a swarm of over 30 small drones. The company also completed a guided flight test for its proposed replacement to the US Army's Stinger missile.",
+    "detail": "Lockheed Martin successfully conducted two military technology demonstrations: one involving a single operator controlling a swarm of over 30 small uncrewed aerial vehicles, and another featuring a guided flight test of the company's proposed replacement for the U.S. Army's FIM-92 Stinger missile. This matters because modern conflicts increasingly rely on low-cost, coordinated drone swarms for reconnaissance and attack, requiring advanced countermeasures and replacement systems for legacy shoulder-fired missiles like the Stinger, which has been heavily depleted through exports to Ukraine and international stockpiles. The Stinger missile has been the U.S. military's primary short-range air defense weapon since the 1980s, but evolving threats from drones and advanced aircraft necessitate next-generation alternatives capable of precision guidance and scalable deployment.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "military",
+    "title": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
+    "link": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+    "source": "Breaking Defense",
+    "published": "2026-12-12T02:09:00+09:00",
+    "summary": "The US Army has selected Oshkosh Defense to develop the autonomous mobility platform for the CAML medium launcher. The system combines self-driving capabilities with a modular munitions pallet launcher.",
+    "detail": "The U.S. Army selected Oshkosh Defense to develop the autonomous mobility platform for the Common Autonomous Missile Launcher (CAML) medium launcher. This platform serves as the self-driving, optionally crewed base vehicle combined with a munitions pallet. This development is significant as the military pushes to remove soldiers from high-risk combat zones by automating artillery and missile launch systems. Integrating autonomy into mobile launchers allows forces to quickly deploy firepower and relocate before enemy counter-battery fire can target them, minimizing human casualties while increasing tactical agility on modern battlefields.",
+    "score": 8.0,
+    "wow": true
+  },
+  {
+    "topic": "military",
+    "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+    "link": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+    "source": "Breaking Defense",
+    "published": "2026-12-12T04:58:00+09:00",
+    "summary": "The US Army has awarded Carnegie Robotics a $606 million production contract for autonomous logistics vehicles. The Autonomy Transport Vehicle System is designed to reduce soldier exposure in dangerous supply missions.",
+    "detail": "The U.S. Army awarded Carnegie Robotics a $606 million contract to develop autonomous logistics vehicles under the Autonomy Transport Vehicle System program, marking the first major production award for the initiative. The primary goal is to minimize the exposure of soldiers to frontline threats—such as improvised explosive devices and ambushes—while reducing the manpower burden required for routine supply chains. Transporting food, fuel, and ammunition has historically required vast numbers of troops for convoy duty. Autonomous logistics trucks promise to keep supply lines moving around the clock with fewer personnel exposed to hostile environments.",
+    "score": 8.0,
+    "wow": true
+  },
+  {
+    "topic": "military",
+    "title": "Space Force standing up new acquisition shop for global orbital cargo delivery network",
+    "link": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
+    "source": "Breaking Defense",
+    "published": "2026-12-11T23:06:00+09:00",
+    "summary": "The US Space Force is establishing a new acquisition office dedicated to developing a global orbital cargo delivery network. The initiative aims to build a mature space logistics infrastructure for rapid transport.",
+    "detail": "The U.S. Space Force is establishing a new acquisition office dedicated to developing a global orbital cargo delivery network, aiming to build a mature space logistics infrastructure. This initiative seeks to leverage commercial aerospace advancements to rapidly transport military cargo, equipment, and potentially personnel anywhere on Earth via rocket flight through space. While traditional cargo aircraft take hours or days to cross oceans, suborbital or orbital rocket transport could deliver thousands of pounds of critical supplies globally in under an hour, fundamentally transforming military rapid response capabilities and logistics logistics.",
+    "score": 8.0,
+    "wow": true
+  },
+  {
+    "topic": "military",
+    "title": "GenAI.mil Users Build 600,000 AI Agents in Pentagon Platform’s First Year",
+    "link": "https://thedefensepost.com/2026/12/12/genai-mil-users-build-600000-ai-agents-in-pentagon-platforms-first-year/",
+    "source": "The Defense Post",
+    "published": "2026-12-12T19:11:02+09:00",
+    "summary": "Military and civilian personnel have deployed over 600,000 AI agents on the Pentagon's GenAI.mil platform during its first year of operation. The system is transitioning from basic chat functions to automating routine administrative and staff tasks.",
+    "detail": "Military and civilian personnel created over 600,000 artificial intelligence agents on the Pentagon's GenAI.mil platform during its first year of operation, according to partner Google. The platform has evolved from basic chatbot interactions into a tool that automates routine administrative and staff work. This milestone reflects the rapid adoption of generative AI within the Department of Defense to streamline bureaucracy, analyze large volumes of data, and handle repetitive tasks. As the military faces recruitment challenges and administrative backlogs, automating routine staff work aims to free up personnel for higher-level strategic and operational duties.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "Engineers design a mechanical computer that uses waves to think",
+    "link": "https://newatlas.com/technology/mechanical-computer-uses-waves-to-perceive/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-12T16:03:00+09:00",
+    "summary": "University of Michigan engineers have designed a mechanical computer that uses fluid waves instead of electrical voltages to process and compute information.",
+    "detail": "Engineers at the University of Michigan have designed a mechanical computing system that processes information using physical waves rather than electronic voltages. While modern computing relies on microscopic transistors and binary electrical signals, this new approach manipulates wave interference patterns to perform logical operations. This matters because it offers an alternative path for computing in extreme environments—such as high-radiation areas or deep space—where traditional electronics fail. The background of mechanical computing dates back to Charles Babbage's 19th-century Difference Engine, but this modern iteration leverages wave mechanics to rethink how computation can physically occur.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "business",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source": "The Verge",
+    "published": "2026-12-12T04:00:00+09:00",
+    "summary": "OpenAI has rolled out GPT-6.3 Astra, its new flagship model capable of natively processing audio and video streams without intermediate transcriptions.",
+    "detail": "OpenAI has announced GPT-6.3 Astra, its new flagship AI model capable of natively processing audio and video input. Previously, most multimodal AI models handled audio and video by converting them into intermediate formats like text transcripts or static images before analysis. By processing raw sensory data natively, the model can perceive nuances in tone, pacing, and motion directly. This matters because it significantly reduces latency and improves the model's contextual understanding during real-time interactions, representing a major shift toward more human-like, continuous AI perception.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "business",
+    "title": "FiWAS tech turns patients' clothing into a full-time 'wearable stethoscope'",
+    "link": "https://newatlas.com/medical-devices/fiwas-wireless-wearable-stethoscope-clothing/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-12T05:21:05+09:00",
+    "summary": "Researchers at the National University of Singapore have developed FiWAS tech, which transforms ordinary patient clothing into a continuous wearable stethoscope.",
+    "detail": "Researchers at the National University of Singapore have developed FiWAS, a technology that transforms ordinary patient clothing into a continuous wearable stethoscope. The smart fabric embeds acoustic sensors directly into garments, allowing for the continuous, real-time monitoring of heart and lung sounds outside of clinical settings. This matters because traditional auscultation—listening to internal organ sounds—only provides a brief snapshot during a doctor's visit. Continuous monitoring can catch early warning signs of cardiovascular and respiratory deterioration, bridging the gap between sporadic hospital check-ups and round-the-clock patient care.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch",
+    "published": "2026-12-12T01:10:27+09:00",
+    "summary": "Karman, a SpaceX-inspired heat pump startup, has raised $320 million to produce high-capacity cooling systems for data centers.",
+    "detail": "Karman, a heat pump startup drawing inspiration from aerospace engineering, has raised $320 million to scale its high-capacity cooling systems for data centers. The company's heat pump unit (HPU) is designed to move 10 megawatts of heat while replacing five conventional chillers and consuming 10 percent less power. This matters because the rapid growth of artificial intelligence and cloud computing has dramatically increased data center energy consumption and heat generation, straining power grids. Efficient, high-capacity cooling solutions are critical for managing the thermal output of next-generation server infrastructure sustainably.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "We may have spotted the first exomoons",
+    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+    "source": "Ars Technica",
+    "published": "2026-12-12T01:08:58+09:00",
+    "summary": "Astronomers report the potential detection of candidate exomoons orbiting objects in space, though their exact orbital mechanics remain unconfirmed.",
+    "detail": "Astronomers may have detected the first confirmed exomoons—moons orbiting planets outside our solar system. Finding exomoons has historically been extremely difficult because they are small, dim, and situated at vast interstellar distances from Earth. Adding to the intrigue of this potential discovery, scientists are investigating whether the host planet itself is a rogue planet drifting through space without orbiting a parent star. This matters because confirming exomoons and free-floating planetary systems provides vital clues about planetary system formation, gravitational dynamics, and the prevalence of diverse celestial bodies in the universe.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
+    "source": "\"(startup OR startups) (raises OR \"Series A\" OR \"Series B\" OR \"seed round\" OR funding) when:2d\" - Google News",
+    "published": "2026-12-12T20:27:02+09:00",
+    "summary": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man Instagram",
+    "detail": "Noida-based drone manufacturer Raphe mPhibr secured Rs 200 crore (approximately $21.6 million) in a Series C funding round, pushing its valuation to $2.25 billion. This milestone makes Raphe mPhibr India's first defense technology unicorn—a privately held startup valued at $1 billion or more—and the 144th unicorn in the country overall. The company specializes in designing and manufacturing advanced unmanned aerial vehicles (UAVs) and related defense systems. This funding highlights the rising investor confidence in India's domestic defense manufacturing sector, which has been strongly encouraged by government initiatives aimed at reducing military import dependence and fostering local technological innovation for national security.",
+    "score": 6.3,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "AfricaTech Prize: RFI and VivaTech launch startup award - Socialnetlink",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlVHaXJ3YVhtLUhyeGo3c2hhRktsalBhS0laMnFIV19zOTdIMExfd1pzRTlZODZ6OEppN0k0dks4UXU2eWJSSElSZmZRZmJmdFFKa3lGQnVveUQtelU3aHJNOXNYeHVPMGVpeDVVaV9xMWpMZ3VHRTA4N2lNNXBSTF9UdHlraERNbXVPaXY1VjhRalJ3RHV2T0c2azBCNms?oc=5",
+    "source": "\"(startup OR startups) (raises OR \"Series A\" OR \"Series B\" OR \"seed round\" OR funding) when:2d\" - Google News",
+    "published": "2026-12-12T19:20:49+09:00",
+    "summary": "AfricaTech Prize: RFI and VivaTech launch startup award Socialnetlink",
+    "detail": "Radio France Internationale (RFI) and VivaTech have jointly launched the AfricaTech Prize, a new startup award designed to recognize and support innovative technology ventures across the African continent. The initiative aims to highlight high-potential startups tackling local and global challenges through digital solutions, offering winners increased visibility, networking opportunities, and potential access to investors. VivaTech is one of Europe's largest annual technology and startup events, while RFI is a major international news broadcaster with a strong presence in Africa. The award underscores the growing recognition of Africa's vibrant tech ecosystem and the critical role digital entrepreneurship plays in the region's economic development.",
+    "score": 6.3,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform - Indian Startup News",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXNGRkJubkFwbUNISkdoQ0c4aEhQTzNDSWIzX2cybndxdWFHMzl3enNCQndsVHo0bUZZUE5QSElDRTdnR3dZdHpmZFU2V3pKbnNvd3J1VUNxVUZwcWV1Nm5RRDhfSVNKMlJzdHRUdmE4czc3X2I5eFBLQ2g0SG1mUkRzdDdmSzNKaFJpUThLemlZQWM3Sy1JZTFXZ1FUY0hnN0JhSW9QWHV6TzRMWWJScXliY3ZnX3M0NXFJWkNkN3lWQlp0dDlZOFJsTlpvSmowVHR4b3VjZEZoSnI4UVpkY2htSzHSAeQBQVVfeXFMTlVzRkZCbm5BcG1DSEpHaENHOGhIUE8zQ0liM19nMm53cXVhRzM5d3pzQkJ3bFR6NG1GWVBOUEhJQ0U3Z0d3WXR6ZmRVNld6Sm5zb3dydVVDcVVGcHFldTZuUUQ4X0lTSjJSc3R0VHZhOHM3N19iOXhQS0NoNEhtZlJEc3Q3ZkszSmhSaVE4S3ppWUFjN0stSWUxV2dRVGNIZzdCYUlvUFh1ek80TFliUnF5YmN2Z19zNDVxSVpDZDd5VkJadHQ5WThSbE5ab0pqMFR0eG91Y2RGaEpyOFFaZGNobUsx?oc=5",
+    "source": "\"(startup OR startups) (raises OR \"Series A\" OR \"Series B\" OR \"seed round\" OR funding) when:2d\" - Google News",
+    "published": "2026-12-12T15:29:20+09:00",
+    "summary": "Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform Indian Startup News",
+    "detail": "Indian wealthtech startup ZFunds has raised Rs 50 crore in a new funding round to scale its artificial intelligence-driven tools, expand its product offerings to include insurance, and launch a Portfolio Management Service (PMS) platform. ZFunds operates in the digital wealth management space, aiming to make financial planning and mutual fund investments more accessible to retail investors through technology. The infusion of capital will allow the company to upgrade its proprietary AI algorithms for personalized financial advice and broaden its service portfolio to capture a larger share of India's rapidly growing retail investment market, driven by rising financial literacy and digital adoption.",
+    "score": 6.3,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "Cisco Acquires Stealth AI Security Startup Crimson Ray; Its Fourth Acquisition of 2026 - CXOToday.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW5pZW9TX0JBRS01SjQ3b0drTGdQb1RORDM5WkVvakVmaXRuY1YzeWFCTGRJbU1FU25EbXhBLVJxRWdldjA5R0otWnNxU1lJMnJDMVNpVUdRWUlhc1EtX1RwaFdrZ0tyc3diYkNjUlZHWUZseEY1RUtpUTM4aDRBWklTRnlacjhaLTNqc0xBeHhhQXhSazNpM2VBdWQ4OW9rakxvNnlnZjJVdXoxM3Y4N2hKaE93ak0?oc=5",
+    "source": "\"(acquires OR acquisition OR \"strategic investment\" OR \"invests in\" OR \"takes stake\" OR \"leads round\") (AI OR startup OR technology OR chip OR biotech) when:2d\" - Google News",
+    "published": "2026-12-12T13:54:05+09:00",
+    "summary": "Cisco Acquires Stealth AI Security Startup Crimson Ray; Its Fourth Acquisition of 2026 CXOToday.com",
+    "detail": "Networking and cybersecurity giant Cisco has acquired Crimson Ray, a stealth-mode artificial intelligence security startup, marking Cisco's fourth acquisition of 2026. Crimson Ray specializes in AI-driven security solutions designed to protect enterprise infrastructure and AI models from emerging threats. Operating in stealth mode meant the startup worked largely out of the public eye until the acquisition. For Cisco, absorbing Crimson Ray strengthens its cybersecurity portfolio as organizations increasingly integrate complex AI systems into their operations and require advanced defense mechanisms to secure them against sophisticated cyberattacks.",
+    "score": 6.3,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "Data center cooling startup Karman Industries raises $320M, reaching $1.6B valuatio - L.A. Business First - The Business Journals",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1AzNHVKVXYxanp3QVdCQ2lOckNPS24yU1hpV1dPVERILWUzYzdCZURDNmtCdjZlYXMwNUxBX2VkWElWZmFNdW9VU3I2Y2NHNHhGdUFqaFRoR1lHUEZ0OXRUT0FCa0dxOGxkc1ROUXo4ajVCQkNaZ0ZTbVpxU1BqU3pOQUVyRll3RFFEZ0dIWE9Zek9fbjgteFdWQm4zSUJueHh0MWhqalktTVhV?oc=5",
+    "source": "\"(startup OR startups) (raises OR \"Series A\" OR \"Series B\" OR \"seed round\" OR funding) when:2d\" - Google News",
+    "published": "2026-12-12T07:46:00+09:00",
+    "summary": "Data center cooling startup Karman Industries raises $320M, reaching $1.6B valuatio - L.A. Business First The Business Journals",
+    "detail": "Karman Industries, a startup specializing in advanced cooling solutions for data centers, has raised $320 million in a recent funding round, propelling its valuation to $1.6 billion and granting it unicorn status. Data centers consume massive amounts of energy and generate extreme heat, requiring sophisticated cooling systems to maintain optimal hardware performance and prevent failures. As the rapid expansion of artificial intelligence and cloud computing places unprecedented computational and thermal demands on data centers, efficient cooling technologies have become critical infrastructure investments. The substantial capital raised by Karman Industries reflects the booming market demand for innovative thermal management solutions in modern computing facilities.",
+    "score": 6.3,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+    "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+    "source": "Decrypt",
+    "published": "2026-12-11T19:01:56+09:00",
+    "summary": "Ledger has confirmed a Taproot vulnerability affecting older versions of its Bitcoin application. Security researchers estimate substantial exposure across user funds, prompting urgent warnings for users to update and migrate assets.",
+    "detail": "Hardware wallet manufacturer Ledger confirmed a vulnerability in older versions of its Bitcoin application involving Taproot addresses. Taproot is a major Bitcoin upgrade introduced in 2021 that improves privacy and efficiency for complex transactions, including multi-signature setups. The flaw potentially exposes private keys for certain Taproot addresses derived using older firmware, putting an estimated 1,211 bitcoins at risk according to security firm Galaxy. Ledger has urged affected users to update their apps and move their funds to newly generated, secure addresses immediately. This incident highlights the ongoing challenge of maintaining backward compatibility in hardware wallets without introducing critical security regressions.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+    "source": "Decrypt",
+    "published": "2026-12-11T22:33:44+09:00",
+    "summary": "Cryptocurrency developers are accelerating efforts to implement post-quantum cryptography. Coinbase and Ethereum core developers are reportedly adjusting development roadmaps and sacrificing features to speed up quantum-resistant upgrades.",
+    "detail": "Cryptocurrency platforms and developers are accelerating efforts to upgrade their security frameworks against future quantum computers. Coinbase outlined its strategic roadmap for post-quantum cryptography, while Ethereum developers are considering deprioritizing other roadmap features to fast-track quantum resistance. Current blockchain cryptography relies heavily on mathematical problems like elliptic curve discrete logarithms and large prime factorization, which sufficiently powerful quantum computers could theoretically solve using algorithms like Shor's algorithm. By transitioning to post-quantum cryptographic standards before quantum computers achieve commercial scale, the blockchain industry aims to prevent catastrophic private key compromises and loss of funds.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+    "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "published": "2026-12-11T21:41:31+09:00",
+    "summary": "Zcash has added quantum-resistant signature schemes to its testnet environment while freezing new deposits into its older Sapling privacy pool. The update prepares the network for upcoming protocol upgrades.",
+    "detail": "Privacy-focused cryptocurrency Zcash updated its testnet to support post-quantum signatures for transparent transactions while halting new deposits into its older Sapling privacy pool. This move marks an early step toward shielding the network from the long-term threat of quantum computing decryption. The Sapling pool, introduced in 2018 to improve the efficiency of zero-knowledge shielded transactions, is being phased out or restricted as developers transition the network architecture to newer cryptographic primitives. This testing phase allows developers to evaluate quantum-resistant signature schemes in a live environment without risking mainnet funds.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Washington state judge rules Coinbase staking is not a security",
+    "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "published": "2026-12-11T18:14:53+09:00",
+    "summary": "A Washington state judge has ruled that Coinbase's cryptocurrency staking service does not qualify as a security. The court dismissed a proposed $4 million fine against the exchange.",
+    "detail": "A Washington state superior court judge ruled that Coinbase's cryptocurrency staking service does not qualify as a security, setting aside a proposed $4 million fine levied by state regulators. Staking allows users to lock up their digital assets to help validate blockchain transactions in exchange for rewards. State regulators had argued that this offering violated securities laws by functioning similarly to an investment contract. The ruling provides a legal victory for Coinbase and the broader crypto industry, which has faced extensive scrutiny from federal and state agencies regarding whether various staking and yield-generating products fall under securities regulations.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "published": "2026-12-12T15:44:00+09:00",
+    "summary": "The European Central Bank is reportedly evaluating an adaptable digital euro architecture incorporating 'cryptoagility.' This design would allow authorities to frequently and easily modify underlying cryptography algorithms to counter future security threats.",
+    "detail": "The European Central Bank (ECB) is reportedly evaluating a flexible architecture for the digital euro centered on 'cryptoagility'—the capacity to seamlessly swap cryptographic algorithms as technology evolves. As quantum computing and other advanced cryptographic threats develop, traditional static security implementations risk becoming obsolete. By designing a central bank digital currency (CBDC) with adaptable cryptography, the ECB aims to future-proof the digital euro against emerging security vulnerabilities without requiring a complete system overhaul. This approach ensures long-term operational resilience and adaptability to international security standards.",
+    "score": 7.0,
+    "wow": false
+  }
+]

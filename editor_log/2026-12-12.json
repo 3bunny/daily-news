@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "grade": "A",
+  "note": "Today's edition delivers exceptional, high-impact breakthroughs across military autonomy, next-gen AI capabilities, and critical crypto-security updates. A remarkably strong news cycle overall.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 0
+  },
+  "wow": 6,
+  "source_suggestions": [
+    "World Economics: Financial Times - Global Economy -> https://www.ft.com/global-economy?format=rss",
+    "World Economics: The Economist - Finance and Economics -> https://www.economist.com/finance-and-economics/rss.xml",
+    "World Economics: Bloomberg - Economics -> https://news.google.com/rss/search?q=site:bloomberg.com+economics&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "sources_added": [
+    "economics: https://www.ft.com/global-economy?format=rss",
+    "economics: https://news.google.com/rss/search?q=site:bloomberg.com+economics&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 11,
+    "fail": 1,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=31280): Unterminated string starting at: line 773 column 18 (char 31191)"
+  }
+}
