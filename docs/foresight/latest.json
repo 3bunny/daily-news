@@ -1,131 +1,119 @@
 {
-  "intro": "This week's technological advancements highlight significant strides in uncrewed maritime systems, space-based defense capabilities, and advanced robotics. Innovations ranging from modular drone ships to space interceptors and AI-powered factories demonstrate a continued push toward automated and modular engineering.",
+  "intro": "A plain roundup of the week's notable military and business technology (full analysis was unavailable this run).",
   "deep_dives": [
     {
-      "title": "Sailing the Unseen Seas: How Military Marine Drones Are Transforming Our Ocean Future",
-      "what_happened": "Naval forces globally are rapidly adopting uncrewed and autonomous maritime systems—ranging from modular robotic arsenal ships to specialized drone carriers. These unmanned vessels use advanced sensors and artificial intelligence (AI, software that enables machines to perform tasks typically requiring human intelligence) to conduct complex underwater missions without risking human lives. Originally driven by military necessity, this surge in robotic seafaring mirrors the history of technologies like GPS and the internet, which inevitably transition into powerful commercial tools.",
-      "enabling_tech": [
-        {
-          "name": "Autonomous Navigation AI",
-          "why": "Algorithms that allow ships to steer, avoid obstacles, and complete missions at sea without human hands on the wheel."
-        },
-        {
-          "name": "Modular Payload Systems",
-          "why": "Interchangeable cargo designs that let a single vessel quickly swap between weapons, sensors, or cargo containers depending on the mission."
-        },
-        {
-          "name": "Acoustic and Subsea Sensors",
-          "why": "Advanced sonar and imaging tech used to map the ocean floor, detect underwater hazards, and monitor marine environments."
-        }
-      ],
+      "title": "Norway Advances Procurement of New Standardized Vessels",
+      "what_happened": "The deadline for applying for prequalification for the competition to build new ocean-going standardized vessels for the Norwegian Armed Forces has now expired. The Norwegian Defence Materiel Administration (FMA) has received several applications and is now starting to assess which suppliers qualify for the further competition. Norwegian Defence Materiel Administration press release The deadline for ... The post Norway Advances Procurement of New Standardized Vessels appeared first on Naval News .",
+      "enabling_tech": [],
       "pioneers": [
         {
-          "name": "Kership",
-          "role": "French shipbuilder that unveiled the SV70 DC drone carrier, adapting military support vessels into dedicated motherships for marine robotics."
-        },
-        {
-          "name": "Thales",
-          "role": "Defense and technology contractor building advanced shore operation centers and autonomous mine warfare systems for naval flotillas."
+          "name": "Naval News",
+          "role": "reporting outlet"
         }
       ],
-      "spillover": "Much like GPS started in the military before powering smartphone maps, marine drone tech is expected to reach widespread commercial use over the next 5 to 10 years. Expect these autonomous vessels to revolutionize offshore wind farm maintenance, commercial fishing management, deep-sea scientific research, and automated cargo shipping.",
-      "watchlist": [
-        {
-          "name": "Autonomous Cargo Shipping Startups",
-          "note": "Companies applying military-grade self-driving tech to commercial freight ships to reduce shipping costs and human error."
-        },
-        {
-          "name": "Subsea Infrastructure Monitoring Firms",
-          "note": "Commercial entities using drone motherships to inspect and protect vital underwater internet cables and pipelines."
-        }
-      ]
+      "spillover": "",
+      "watchlist": []
     },
     {
-      "title": "From the Heavens to Earth: The Dual-Use Potential of Space-Based Interceptors",
-      "what_happened": "Recent military disclosures reveal that China conducted a test of a space-based interceptor, a satellite capable of firing a projectile to destroy incoming missiles from orbit. This escalation in the weaponization of space highlights a profound shift in strategic defense, moving missile interception entirely off the Earth's surface. While born from geopolitical rivalry, the underlying engineering required to orchestrate ultra-precise tracking and kinetic maneuvers in the vacuum of space has massive implications for civilian industries.",
-      "enabling_tech": [
-        {
-          "name": "Kinetic Interception",
-          "why": "The technology of hitting a bullet with a bullet using pure physics and extreme velocity, rather than explosives, which translates into hyper-precise targeting."
-        },
-        {
-          "name": "Orbital Maneuverability",
-          "why": "Advanced propulsion and micro-thrusters that allow satellites to dynamically alter their orbits in real-time to intercept fast-moving targets."
-        },
-        {
-          "name": "Low-Latency Space Tracking",
-          "why": "A dense network of sensors that can instantly detect, process, and track high-speed objects globally."
-        }
-      ],
+      "title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
+      "what_happened": "The Virginia-class fast-attack submarine launched and recovered the real-time controlled TETRA remotely operated vehicle while submerged to expand undersea domain awareness. U.S. Navy press release Virginia-class fast-attack submarine USS Montana (SSN 794) integrated and conducted operations with the TETRA remotely operated vehicle (ROV) capability during the submarine’s first deployment to the Western Pacific, which concluded ... The post USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific appeared first on Naval News .",
+      "enabling_tech": [],
       "pioneers": [
         {
-          "name": "Adm. Sam Paparo",
-          "role": "U.S. Indo-Pacific Commander who publicly highlighted the strategic implications of the recent Chinese test."
-        },
-        {
-          "name": "Global Defense Agencies",
-          "role": "Military research branches in the U.S. and China driving the miniaturization of sensors and orbital guidance systems."
+          "name": "Naval News",
+          "role": "reporting outlet"
         }
       ],
-      "spillover": "Just as GPS and the internet migrated from Cold War military projects into everyday consumer infrastructure, the extreme tracking, rapid-response computing, and autonomous orbital maneuvering developed for space defense will likely commercialize within the next 10 to 20 years. This technology will form the backbone of commercial space traffic management, planetary defense against asteroid impacts, and ultra-precise orbital logistics required for a booming space economy.",
-      "watchlist": [
-        {
-          "name": "Space Traffic Management Startups",
-          "note": "Companies building collision-avoidance systems for the increasingly crowded low-Earth orbit."
-        },
-        {
-          "name": "Planetary Defense Initiatives",
-          "note": "Commercial and government projects focused on deflecting space rocks using kinetic impactors."
-        },
-        {
-          "name": "Advanced Optical Sensor Manufacturers",
-          "note": "Firms developing high-speed, high-resolution cameras capable of tracking micro-objects in deep space."
-        }
-      ]
+      "spillover": "",
+      "watchlist": []
     },
     {
-      "title": "From Cruise Missiles to Heavy Lifting: The Dual-Use Evolution of Advanced Robotics",
-      "what_happened": "Defense tech companies are rapidly deploying AI-powered automated manufacturing and wearable physical assistance systems originally designed for military supply chains. Machina is building a new automated robotics factory in Alabama to produce components for precision weapons like cruise missiles, while exoskeleton makers like Edgerun are finalizing sales of robotic walking-assist gear to military forces. These developments highlight how hardware engineered for extreme battlefield demands is maturing into commercial-grade automation and labor support.",
-      "enabling_tech": [
-        {
-          "name": "Artificial Intelligence (AI)",
-          "why": "Computer algorithms that allow machines to learn from data and make decisions, enabling factory robots to dynamically adapt manufacturing processes without constant human reprogramming."
-        },
-        {
-          "name": "Powered Exoskeletons",
-          "why": "Wearable robotic frames equipped with electric motors that amplify human strength and endurance, functioning essentially like an 'e-bike' for walking and heavy lifting."
-        }
-      ],
+      "title": "Latvia Trains New Drone-Hunting Platoon With Live Explosive Interceptors",
+      "what_happened": "Latvia has put a new National Guard platoon through live-fire drills with explosive-armed interceptor drones meant to shield Riga and the eastern border from hostile drones. The post Latvia Trains New Drone-Hunting Platoon With Live Explosive Interceptors appeared first on The Defense Post .",
+      "enabling_tech": [],
       "pioneers": [
         {
-          "name": "Ed Mehr",
-          "role": "CEO of Machina, leading the establishment of AI-powered robotics factories for defense and precision manufacturing."
-        },
-        {
-          "name": "Edgerun Leadership",
-          "role": "Pioneering the commercialization and military deployment of hip-mounted walking-assistance exoskeletons to combat fatigue."
+          "name": "The Defense Post",
+          "role": "reporting outlet"
         }
       ],
-      "spillover": "Just as the internet and GPS transitioned from military roots to everyday consumer and industrial staples, battlefield robotics and AI manufacturing are poised to cross over into the commercial mainstream. Within 3 to 7 years, expect to see the AI-driven manufacturing techniques pioneered in defense facilities streamline civilian supply chains, while affordable exoskeletons transition from soldiers to logistics workers, warehouse staff, and eventually aging consumers needing mobility assistance.",
-      "watchlist": [
+      "spillover": "",
+      "watchlist": []
+    },
+    {
+      "title": "Would-Be Stinger Successor Locks On, Hits Target in Single Flight",
+      "what_happened": "The missile Lockheed Martin hopes will replace the Stinger has scored its first guided hit. The post Would-Be Stinger Successor Locks On, Hits Target in Single Flight appeared first on The Defense Post .",
+      "enabling_tech": [],
+      "pioneers": [
         {
-          "name": "Machina",
-          "note": "Watch how their Huntsville AI-powered factory scales and whether their automated manufacturing techniques successfully adapt to civilian industrial goods."
-        },
-        {
-          "name": "Edgerun",
-          "note": "Monitor their transition from military trials in Ukraine and the US to commercial logistics, construction, and healthcare markets."
+          "name": "The Defense Post",
+          "role": "reporting outlet"
         }
-      ]
+      ],
+      "spillover": "",
+      "watchlist": []
+    },
+    {
+      "title": "Japan Nears Completion of Ship-Launched Type 12 Long-Range Missile",
+      "what_happened": "Japan has test-fired the ship-launched version of its upgraded Type 12 missile six times, bringing a long-range strike weapon for its navy close to completion. The post Japan Nears Completion of Ship-Launched Type 12 Long-Range Missile appeared first on The Defense Post .",
+      "enabling_tech": [],
+      "pioneers": [
+        {
+          "name": "The Defense Post",
+          "role": "reporting outlet"
+        }
+      ],
+      "spillover": "",
+      "watchlist": []
+    },
+    {
+      "title": "GenAI.mil Users Build 600,000 AI Agents in Pentagon Platform’s First Year",
+      "what_happened": "US military and civilian personnel have built more than 600,000 AI agents on the Pentagon’s GenAI.mil platform in its first year, Google said, as the tool moves from chat into automating routine staff work. The post GenAI.mil Users Build 600,000 AI Agents in Pentagon Platform’s First Year appeared first on The Defense Post .",
+      "enabling_tech": [],
+      "pioneers": [
+        {
+          "name": "The Defense Post",
+          "role": "reporting outlet"
+        }
+      ],
+      "spillover": "",
+      "watchlist": []
+    },
+    {
+      "title": "Taiwan Formally Accepts First MQ-9B SkyGuardian Surveillance Drones",
+      "what_happened": "Taiwan has accepted its first two MQ-9B SkyGuardian drones, giving its air force long-endurance surveillance aircraft to monitor activity around the island. The post Taiwan Formally Accepts First MQ-9B SkyGuardian Surveillance Drones appeared first on The Defense Post .",
+      "enabling_tech": [],
+      "pioneers": [
+        {
+          "name": "The Defense Post",
+          "role": "reporting outlet"
+        }
+      ],
+      "spillover": "",
+      "watchlist": []
+    },
+    {
+      "title": "French Tiger Helicopters Intercepted Iranian Drones, Airbus Says",
+      "what_happened": "France has used Tiger attack helicopters to intercept Iranian drones in the Middle East this year, manufacturer Airbus has said. The post French Tiger Helicopters Intercepted Iranian Drones, Airbus Says appeared first on The Defense Post .",
+      "enabling_tech": [],
+      "pioneers": [
+        {
+          "name": "The Defense Post",
+          "role": "reporting outlet"
+        }
+      ],
+      "spillover": "",
+      "watchlist": []
     }
   ],
   "disclaimer": "The watchlist is informational only and not financial advice.",
+  "_fallback_reason": "theme selection failed",
   "_diagnostics": {
     "key_present": true,
     "corpus": 40,
     "steps": [
       {
-        "select": "ok"
+        "select": "HTTP 503: b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'"
       }
     ]
   }
