@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "grade": "A+",
+  "note": "Today's briefing is packed with groundbreaking developments, featuring monumental AI funding rounds, major defense tech milestones, and revolutionary energy and battery breakthroughs.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 4,
+    "economics": 5
+  },
+  "wow": 9,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 12,
+    "fail": 0,
+    "last_error": null
+  }
+}
