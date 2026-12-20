@@ -1,0 +1,136 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Foresight — Week of December 20, 2026</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet"><style>
+:root{
+  --paper:#f7f3ea; --ink:#1c1a17; --muted:#6b6358; --rule:#d8cfbf;
+  --accent:#8a1f1f; --accent2:#2a3d54; --pill:#efe8da; --wow:#b8860b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;line-height:1.6;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:32px 22px 80px}
+a{color:inherit}
+/* Masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding-bottom:14px}
+.masthead h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;
+  letter-spacing:.04em;margin:.1em 0;font-size:clamp(34px,7vw,58px);line-height:1}
+.tagline{font-style:italic;color:var(--muted);font-size:15px;margin-top:6px}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+  margin-top:12px}
+/* Editor's note */
+.ednote{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent);
+  padding:14px 18px;margin:26px 0;border-radius:3px}
+.ednote .lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);
+  font-family:Helvetica,Arial,sans-serif;font-weight:700}
+.ednote .grade{float:right;font-family:'Playfair Display',Georgia,serif;font-weight:900;
+  font-size:34px;line-height:1;color:var(--accent)}
+.ednote p{margin:.4em 0 0;font-style:italic}
+/* Sections */
+.section{margin-top:40px}
+.section-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);
+  padding-bottom:6px}
+.section-head h2{font-family:'Playfair Display',Georgia,serif;margin:0;font-size:25px;font-weight:800}
+.section-head .blurb{color:var(--muted);font-style:italic;font-size:13.5px}
+.section.lead .section-head h2{color:var(--accent)}
+/* Stories */
+.story{padding:20px 0;border-bottom:1px solid var(--rule)}
+.story:last-child{border-bottom:none}
+.story h3{margin:0 0 6px;font-size:20px;line-height:1.3;font-weight:700}
+.story h3 a{text-decoration:none}
+.story h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.meta{font-size:12px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.pill{background:var(--pill);border:1px solid var(--rule);border-radius:20px;
+  padding:2px 10px;letter-spacing:.04em}
+.wow{background:var(--wow);color:#fff;border-color:var(--wow);font-weight:700}
+.story p{margin:0;font-size:16.5px}
+.empty{color:var(--muted);font-style:italic;padding:14px 0}
+/* Footer / nav */
+.foot{margin-top:54px;border-top:3px double var(--ink);padding-top:16px;
+  font-size:13px;color:var(--muted);text-align:center}
+.foot a{color:var(--accent2);font-weight:700}
+.archive-list{list-style:none;padding:0}
+.archive-list li{border-bottom:1px solid var(--rule);padding:12px 2px}
+.archive-list a{text-decoration:none;font-size:18px;font-weight:700}
+.archive-list .g{float:right;color:var(--accent);font-weight:700}
+@media print{body{background:#fff}.foot a{color:#000}}
+/* Foresight (embedded in daily paper + standalone pages) */
+.fs-section{margin-top:50px}
+.fs-section .section-head h2{color:var(--accent2)}
+.fs-intro{font-size:17px;font-style:italic;color:var(--muted);margin:18px 0 8px}
+.dive{margin-top:34px;border-top:1px solid var(--rule);padding-top:16px}
+.dive h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;margin:0 0 8px;color:var(--accent2)}
+.dive .happened{font-size:16.5px;margin:0 0 14px}
+.block{margin:13px 0}
+.block .h{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;
+  font-family:Helvetica,Arial,sans-serif;color:var(--accent);margin-bottom:6px}
+.kv{margin:5px 0;font-size:15.5px}
+.kv b{color:var(--ink)}
+.spill{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--accent2);
+  padding:10px 14px;border-radius:3px;font-size:15.5px}
+.watch{margin:0;padding-left:18px}
+.watch li{margin:5px 0;font-size:15.5px}
+.disclaimer{margin-top:24px;font-size:12.5px;color:var(--muted);font-style:italic;
+  border-top:1px solid var(--rule);padding-top:12px}
+.fs-more{margin-top:18px;font-size:13px}
+.fs-more a{color:var(--accent2);font-weight:700}
+/* Read more */
+details.readmore-d{margin-top:10px}
+details.readmore-d summary{cursor:pointer;list-style:none;font-family:Helvetica,Arial,sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent2)}
+details.readmore-d summary::-webkit-details-marker{display:none}
+details.readmore-d summary::after{content:" B8"}
+details.readmore-d[open] summary::after{content:" BE"}
+.readmore{margin-top:8px;font-size:15.5px;color:var(--ink)}
+/* Bionic reading toggle */
+#bionic-toggle{position:fixed;right:14px;bottom:14px;z-index:60;font-family:Helvetica,Arial,sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.04em;background:var(--accent2);color:#fff;border:none;
+  border-radius:20px;padding:9px 15px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25);opacity:.85}
+#bionic-toggle:hover{opacity:1}
+@media print{#bionic-toggle{display:none}}
+/* Top Ten Today */
+.topten{margin:26px 0 8px;background:#fff;border:1px solid var(--rule);border-radius:4px;padding:16px 18px 12px}
+.topten h2{font-family:'Playfair Display',Georgia,serif;font-size:21px;margin:0;color:var(--accent)}
+.topten .sub{font-size:12px;color:var(--muted);font-style:italic;margin:2px 0 10px}
+.topten ol{margin:0;padding:0;list-style:none;counter-reset:tt}
+.topten li{counter-increment:tt;display:flex;gap:9px;align-items:baseline;
+  padding:7px 0;border-bottom:1px dotted var(--rule)}
+.topten li:last-child{border-bottom:none}
+.topten li::before{content:counter(tt);font-family:'Playfair Display',Georgia,serif;
+  font-weight:900;color:var(--accent);min-width:20px;font-size:15px}
+.topten a{font-weight:700;text-decoration:none;font-size:15.5px;flex:1}
+.topten a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.tt-grade{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;color:#fff;
+  background:var(--accent2);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.tt-tag{font-family:Helvetica,Arial,sans-serif;font-size:10px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--muted);background:var(--pill);border:1px solid var(--rule);
+  border-radius:20px;padding:1px 8px;white-space:nowrap}
+.pill.tag{background:#edf0f7;border-color:#cfd8ea;color:var(--accent2)}
+</style></head><body><div class='wrap'><header class='masthead'><h1>FORESIGHT</h1><div class='tagline'>Weekly dual-use technology briefing — what the military builds today, the world uses tomorrow</div><div class='dateline'><span>Seoul · Week of December 20, 2026</span><span><a href='../index.html'>← Daily paper</a></span></div></header><p class='fs-intro'>This week highlights major technological advancements in energy generation, directed-energy defense systems, and tactical optics. These developments showcase practical hardware innovations geared toward both field deployment and future commercial energy applications.</p><div class='dive'><h2>From Battlefield to Backyard: The Rise of Transportable Microreactors</h2><p class='happened'>A transportable nuclear microreactor—essentially a compact, highly engineered nuclear power plant designed to fit on the back of a semi-truck—has successfully &#x27;gone critical&#x27; (started a controlled nuclear chain reaction) for the first time in Idaho. Originally commissioned to provide reliable, independent power for remote military bases, this milestone marks a major leap toward mobile, clean energy. Like many foundational technologies before it, what begins as a solution for defense logistics is poised to transform civilian life.</p><div class='block'><div class='h'>Enabling technologies</div><div class='kv'><b>HALEU Fuel</b> — High-Assay Low-Enriched Uranium is a specialized nuclear fuel enriched up to 20% (compared to traditional reactor fuel at around 5%). It allows reactors to be much smaller while operating for years without refueling.</div><div class='kv'><b>Passive Safety Systems</b> — Mechanisms that rely on physics—like natural air circulation and gravity—rather than human intervention or computer controls to shut down the reactor safely if something goes wrong, making catastrophic meltdowns virtually impossible.</div></div><div class='block'><div class='h'>Pioneers &amp; players</div><div class='kv'><b>US Department of Defense (Strategic Capabilities Office)</b> — The primary catalyst and early adopter, funding the development of resilient microreactors (such as Project Pele) to secure energy independence for remote military installations.</div><div class='kv'><b>Department of Energy (Idaho National Laboratory)</b> — Provided the secure, heavily regulated testing grounds where these experimental transportable reactors could be safely assembled and activated for the first time.</div></div><div class='block'><div class='h'>Commercial spillover forecast</div><div class='spill'>Much like GPS and the internet started in defense before reshaping the commercial world, transportable microreactors are expected to transition into civilian markets within the next 10 to 15 years. Their primary commercial use will be providing zero-emission, off-grid power to remote communities, disaster-relief zones, heavy industrial mining sites, and rapidly expanding data centers that require massive amounts of uninterrupted electricity.</div></div><div class='block'><div class='h'>Watchlist (informational)</div><ul class='watch'><li><b>BWX Technologies</b> — A major defense and nuclear contractor leading the physical engineering and manufacturing of transportable microreactor prototypes.</li><li><b>Westinghouse Electric Company</b> — Developing similar micro-scale reactor designs (like the eVinci) aimed at both remote industrial applications and civilian grid support.</li></ul></div></div><div class='dive'><h2>Zapping the Swarm: How Anti-Drone Microwave Tech Moves from the Battlefield to the Home Front</h2><p class='happened'>The U.S. military is deploying Epirus&#x27;s &#x27;Leonidas&#x27; system, a high-power microwave (HPM) weapon designed to disable entire swarms of drones simultaneously using invisible electromagnetic waves. Originally developed for advanced defense applications to counter low-cost drone swarms, this technology represents a major shift in modern warfare. Now, as it transitions to active military service, it paves the way for critical civilian applications like protecting airports and cities from rogue aerial threats.</p><div class='block'><div class='h'>Enabling technologies</div><div class='kv'><b>High-Power Microwave (HPM)</b> — Generates focused beams of electromagnetic energy that fry the internal electronics and guidance systems of incoming drones without needing physical ammunition.</div><div class='kv'><b>Gallium Nitride (GaN) Amplifiers</b> — Advanced semiconductor materials that allow devices to handle massive amounts of power efficiently, shrinking room-sized radar equipment into truck-mounted systems.</div><div class='kv'><b>Software-Defined Beamforming</b> — Uses algorithms to steer invisible microwave energy electronically rather than physically moving a dish, allowing the system to instantly engage multiple fast-moving targets at once.</div></div><div class='block'><div class='h'>Pioneers &amp; players</div><div class='kv'><b>Epirus</b> — The defense-tech company that developed Leonidas, utilizing commercial semiconductor innovations to build software-defined microwave weapons.</div><div class='kv'><b>U.S. Department of Defense</b> — Provided the initial testing grounds, funding, and operational demand to bring high-power microwave counter-drone systems from the lab to the field.</div></div><div class='block'><div class='h'>Commercial spillover forecast</div><div class='spill'>Much like GPS and the internet began as military projects before transforming civilian life, high-power microwave technology is expected to enter the commercial market within the next 3 to 7 years. As manufacturing scales and costs drop, these systems will likely be adopted for civilian airspace security, protecting major international airports, critical energy infrastructure, and public stadiums from unauthorized drone incursions.</div></div><div class='block'><div class='h'>Watchlist (informational)</div><ul class='watch'><li><b>Epirus</b> — The primary pure-play creator of software-defined high-power microwave systems driving both military deployment and future commercial adaptations.</li><li><b>Federal Aviation Administration (FAA)</b> — Regulatory body that will eventually dictate how and when counter-drone microwave systems can be legally operated near civilian airports and populated areas.</li><li><b>Raytheon / RTX</b> — Major defense contractor heavily investing in directed-energy and microwave solutions for layered air defense.</li></ul></div></div><div class='dive'><h2>Smart Tactical Optics: From Battlefield Sightlines to Everyday Vision</h2><p class='happened'>Ukraine’s Ministry of Defense has backed the unveiling of an innovative smart sighting system for rifles that enables soldiers to effectively see and aim around corners. By combining digital optics with wireless data transmission, this technology removes the need for a shooter to physically expose their head or body to enemy fire. It represents the latest leap in soldier systems—gear designed to enhance the awareness, survivability, and lethality of front-line personnel.</p><div class='block'><div class='h'>Enabling technologies</div><div class='kv'><b>Micro-Displays</b> — Ultra-small, high-resolution screens project digital reticles (crosshairs) and video feeds directly into a shooter&#x27;s line of sight without obscuring their view of the real world.</div><div class='kv'><b>Low-Latency Wireless Streaming</b> — High-speed, encrypted data transfer allows video captured by a weapon-mounted camera to appear instantly on a wearable monitor or helmet display with virtually zero delay.</div><div class='kv'><b>Computer Vision</b> — Algorithms that assist in target acquisition, automatically adjusting for environmental factors like wind, gravity, and distance to ensure high accuracy.</div></div><div class='block'><div class='h'>Pioneers &amp; players</div><div class='kv'><b>Defense Tech Startups &amp; Military Labs</b> — Accelerating the integration of commercial-off-the-shelf gaming hardware and smartphone processors into ruggedized military equipment.</div><div class='kv'><b>Frontline Ukrainian Engineers</b> — Rapidly prototyping and stress-testing urban combat optics in active conflict zones to meet immediate tactical needs.</div></div><div class='block'><div class='h'>Commercial spillover forecast</div><div class='spill'>Much like GPS, the internet, and modern lithium-ion batteries—all of which originated in military research before transforming civilian life—smart tactical optics will likely bleed into the commercial market within 5 to 10 years. In the near term, expect to see these technologies adopted by law enforcement and search-and-rescue teams. By the 2030s, the underlying hardware—lightweight augmented reality displays and hazard-detecting vision systems—will likely find its way into industrial safety gear, extreme sports equipment, and consumer augmented reality glasses, allowing workers to see around blind spots in factories or firefighters to navigate through thick smoke.</div></div><div class='block'><div class='h'>Watchlist (informational)</div><ul class='watch'><li><b>Augmented Reality (AR) Hardware Manufacturers</b> — Companies building micro-LED displays and lightweight waveguides that can withstand extreme physical stress.</li><li><b>Dual-Use Venture Capitalists</b> — Investors specifically funding defense-tech startups that have clear commercial adaptation potential.</li></ul></div></div><div class='disclaimer'>The watchlist is informational only and not financial advice.</div><div class='foot'><a href='index.html'>Past Foresight reports →</a></div></div>
+<script>
+(function(){
+  var SEL='.story p, .readmore, .fs-intro, .dive .happened, .spill';
+  var KEY='bionicOn';
+  function bw(w){var m=w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9]+)([\s\S]*)$/);if(!m)return w;
+    var n=Math.max(1,Math.round(m[2].length*0.45));
+    return m[1]+'<b>'+m[2].slice(0,n)+'</b>'+m[2].slice(n)+m[3];}
+  function apply(){document.querySelectorAll(SEL).forEach(function(el){
+    if(el.dataset.bd)return; el.dataset.bd='1'; el.dataset.orig=el.innerHTML;
+    var wk=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),ns=[];
+    while(wk.nextNode())ns.push(wk.currentNode);
+    ns.forEach(function(t){ if(!t.nodeValue.trim())return;
+      var sp=document.createElement('span');
+      sp.innerHTML=t.nodeValue.split(/(\s+)/).map(function(tok){return tok.trim()?bw(tok):tok;}).join('');
+      t.parentNode.replaceChild(sp,t);});
+  });}
+  function unapply(){document.querySelectorAll(SEL).forEach(function(el){
+    if(el.dataset.orig!==undefined){el.innerHTML=el.dataset.orig;delete el.dataset.bd;delete el.dataset.orig;}});}
+  var on; try{var v=localStorage.getItem(KEY); on=(v===null)?true:(v==='1');}catch(e){on=true;}
+  var btn=document.createElement('button'); btn.id='bionic-toggle';
+  function render(){ if(on)apply(); else unapply(); btn.textContent='\u26A1 Faster reading: '+(on?'ON':'OFF'); }
+  btn.onclick=function(){on=!on; try{localStorage.setItem(KEY,on?'1':'0');}catch(e){} render();};
+  if(document.readyState!=='loading'){document.body.appendChild(btn);render();}
+  else document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(btn);render();});
+})();
+</script>
+</body></html>
