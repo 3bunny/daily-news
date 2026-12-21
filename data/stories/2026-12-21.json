@@ -1,0 +1,222 @@
+[
+  {
+    "topic": "military",
+    "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+    "link": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+    "source": "TWZ",
+    "published": "2026-12-21T03:54:33+09:00",
+    "summary": "Observers have noted potential imagery of a previously unseen single-engine tactical fighter jet in China. Specific details regarding the aircraft's specifications, operational capability, and intended role remain unconfirmed.",
+    "detail": "A blurry image or report has emerged suggesting China may be developing a previously unseen single-engine tactical fighter jet. While details remain sparse, aviation analysts are examining the configuration to determine if it is a crewed fighter, an advanced trainer, or a loyal wingman-style uncrewed combat aircraft. Single-engine fighters are typically cheaper and lighter than twin-engine jets, making them attractive for high-volume production and export markets. This potential development highlights China's ongoing expansion and modernization of its military aviation industry, as Beijing seeks to field a diverse array of advanced tactical aircraft to challenge regional and global air superiority.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "military",
+    "title": "SkyFall Says StarGate Evacuation Drone Rescued 10th Ukrainian Soldier",
+    "link": "https://thedefensepost.com/2026/12/20/skyfall-says-stargate-evacuation-drone-rescued-10th-ukrainian-soldier/",
+    "source": "The Defense Post",
+    "published": "2026-12-20T23:28:02+09:00",
+    "summary": "A Ukrainian military drone developer reported that its StarGate evacuation drone successfully completed its tenth casualty evacuation mission. The platform flew a frostbitten infantryman away from a front-line position.",
+    "detail": "A Ukrainian defense technology company, SkyFall, announced that its StarGate evacuation drone successfully rescued its 10th wounded soldier from a front-line position. The soldier, suffering from frostbite, was flown out autonomously or remotely by the uncrewed platform. This highlights the growing reliance on specialized drones in modern warfare for casualty evacuation, particularly in heavily contested or hazardous terrain where traditional ground-based medics face extreme risks from enemy surveillance and fire. Ground-to-air drone logistics are rapidly evolving in the Ukraine conflict to preserve the lives of frontline troops.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "military",
+    "title": "M1E3 Abrams: The US Army’s Next Tank Explained",
+    "link": "https://thedefensepost.com/2026/12/20/m1e3-abrams-the-us-armys-next-tank-explained/",
+    "source": "The Defense Post",
+    "published": "2026-12-21T05:05:02+09:00",
+    "summary": "The US Army is developing the M1E3 Abrams as a lighter, hybrid-powered main battle tank featuring a three-person crew. This design replaces the previously planned SEPv4 upgrade to better meet modern operational demands.",
+    "detail": "The US Army is developing the M1E3 Abrams, a major redesign of its iconic main battle tank. Abandoning the heavier incremental upgrade path known as the SEPv4, the M1E3 focuses on reducing the tank's weight, incorporating a hybrid-electric drive for improved fuel efficiency and silent mobility, and reducing the crew size from four to three by utilizing an automated ammunition loader. These changes are a direct response to modern battlefield lessons, particularly the vulnerability of heavy armor to drone warfare, anti-tank missiles, and logistical supply constraints in complex terrain.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "military",
+    "title": "NORAD Modernization: Canada’s Arctic Defense Overhaul Explained",
+    "link": "https://thedefensepost.com/2026/12/20/norad-modernization-canadas-arctic-defense-overhaul-explained/",
+    "source": "The Defense Post",
+    "published": "2026-12-21T05:05:02+09:00",
+    "summary": "Canada and the United States are undertaking a comprehensive overhaul of North American Aerospace Defense Command (NORAD) radar, command, and fighter infrastructure. Canada has committed 38.6 billion Canadian dollars over 20 years to fund its share of the Arctic defense upgrade.",
+    "detail": "Canada and the United States are undertaking a massive overhaul of the North American Aerospace Defense Command (NORAD) to counter modern air and missile threats, particularly in the Arctic. Canada has committed 38.6 billion Canadian dollars over two decades to upgrade northern radar networks, command and control systems, fighter jet infrastructure, and interceptor weapons. This modernization is driven by the rapid development of stealthy cruise missiles, hypersonic weapons, and increased military activity in the Arctic region by geopolitical rivals like Russia and China, which have rendered Cold War-era early warning systems largely obsolete.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "military",
+    "title": "Russia Says Ukraine Fired Over 200 Drones, Missiles at Crimean Bridge",
+    "link": "https://thedefensepost.com/2026/12/20/russia-says-ukraine-fired-over-200-drones-missiles-at-crimean-bridge/",
+    "source": "The Defense Post",
+    "published": "2026-12-20T23:28:02+09:00",
+    "summary": "Russian authorities claimed that Ukrainian forces launched over 200 drones and missiles at the Crimean Bridge overnight. The alleged attack disrupted rail traffic across the strategic strait connecting Russia to the occupied peninsula.",
+    "detail": "Russian authorities reported that Ukraine launched a massive barrage consisting of over 200 drones and missiles targeting the strategically vital Crimean Bridge, temporarily halting rail traffic. The bridge, which connects mainland Russia to the illegally occupied Crimean Peninsula, serves as a crucial supply artery for Russian military forces operating in southern Ukraine. Repeatedly targeted by Ukrainian forces, the bridge is heavily defended by layered air defense systems and electronic warfare. The scale of the reported attack underscores the ongoing strategic importance of disrupting Russian logistical lines in the ongoing conflict.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge",
+    "published": "2026-12-20T20:59:15+09:00",
+    "summary": "OpenAI reports that its artificial intelligence systems have successfully solved a major mathematical problem previously categorized as a Millennium Prize challenge. If independently verified, the milestone represents a breakthrough in applied mathematical reasoning by AI.",
+    "detail": "OpenAI announced that its artificial intelligence systems have successfully tackled a major open problem from the prestigious Millennium Prize math challenges. While these mathematical claims still require rigorous peer review and formal verification by human mathematicians, the milestone highlights the accelerating capability of AI to contribute to complex theoretical research. If confirmed, this achievement signals a shift where advanced machine learning models move beyond pattern recognition in language and vision to assist in formal abstract reasoning, traditionally the exclusive domain of human mathematicians.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "business",
+    "title": "OpenAI's Skydive could render your mouse and keyboard obsolete",
+    "link": "https://newatlas.com/ai-humanoids/openai-skydive-computer-control/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-20T21:03:00+09:00",
+    "summary": "An experimental interface concept from OpenAI reportedly aims to transform human-computer interaction, potentially bypassing traditional input devices like mice and keyboards. The system relies heavily on advanced voice and AI processing.",
+    "detail": "OpenAI's rumored or newly revealed project, 'Skydive,' points toward a future where traditional input devices like the computer mouse and keyboard could be supplemented or replaced by advanced natural language processing and spatial computing interfaces. Since the invention of the computer mouse in the 1960s and its commercial popularization in the 1980s, physical peripherals have mediated human interaction with computers. New multimodal AI systems aim to understand voice, gestures, and intent directly, potentially streamlining software navigation and altering how humans interact with digital environments.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "Biodegradable paper water bottles edge closer to toppling plastic",
+    "link": "https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-21T02:03:00+09:00",
+    "summary": "Researchers are advancing biodegradable paper water bottles utilizing specialized waterproof coatings to replace traditional plastic containers. These packaging innovations aim to reduce global plastic pollution while maintaining structural integrity.",
+    "detail": "Researchers are advancing biodegradable paper-based water bottles utilizing innovative coatings and materials like metal-organic frameworks to replace conventional single-use plastics. Plastic pollution presents a severe environmental crisis, as petroleum-based bottles persist for centuries in ecosystems. Developing a paper bottle that remains structurally sound while holding liquids addresses a major engineering hurdle. If scaled commercially, these alternative containers could drastically reduce plastic waste while maintaining the convenience of bottled water, though cost, durability, and recycling infrastructure remain critical factors for widespread adoption.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+    "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+    "source": "Ars Technica",
+    "published": "2026-12-20T21:05:36+09:00",
+    "summary": "Climate data indicates that global average surface temperatures exceeded preindustrial baselines by more than 2 degrees Celsius for an extended period. Researchers note that El Niño conditions alone are insufficient to explain the extreme heat and storm intensity.",
+    "detail": "Global surface air temperatures breaching critical thresholds—such as exceeding preindustrial averages by more than 2 degrees Celsius for extended periods—highlight accelerating climate change beyond the cyclic influence of El Niño. While El Niño naturally warms the planet by releasing heat from the tropical Pacific Ocean, it cannot account for the full magnitude of recent temperature anomalies and extreme weather events. Scientists attribute these persistent extremes to the cumulative buildup of greenhouse gases in the atmosphere, driving long-term warming trends and intensifying global hydrological cycles.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "source": "TechCrunch",
+    "published": "2026-12-21T06:05:06+09:00",
+    "summary": "The United States Senate has passed legislation establishing new export controls on advanced semiconductor chips. The bill now awaits consideration in the House of Representatives.",
+    "detail": "The US Senate has advanced new legislation tightening export controls on advanced semiconductor technology, aiming to restrict foreign adversaries from acquiring cutting-edge microchips. Semiconductors are the foundational components for modern computing, military systems, and artificial intelligence development. By restricting the export of sophisticated hardware and chip-making equipment, policymakers seek to maintain national security advantages and protect domestic technological leadership. These legislative actions reflect an ongoing geopolitical strategy to weaponize supply chains and govern the global trade of critical dual-use technologies.",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "link": "https://github.com/deepseek-ai/3fs",
+    "source": "Hacker News: Front Page",
+    "published": "2026-12-21T03:22:56+09:00",
+    "summary": "DeepSeek has released 3FS (High Performance Distributed Filesystem) on GitHub as an open-source project. The system is designed to handle high-throughput, low-latency distributed storage workloads relevant to large-scale AI training.",
+    "detail": "DeepSeek-AI has released 3FS (Fire-Flyer File System), a high-performance distributed file system designed to meet the extreme data-throughput demands of modern artificial intelligence training and inference. What happened is the public release of this infrastructure code, allowing developers and researchers to inspect and utilize a system built to handle massive parallel data access. It matters because training large language models requires moving petabytes of data to thousands of processors simultaneously without bottlenecks; storage and data-loading speeds are often the primary constraints in AI clusters. Background: As AI models grow larger, traditional storage architectures struggle to keep GPUs fed with data, leading to costly idle time. High-performance distributed file systems aim to saturate network bandwidth and deliver massive IOPS (Input/Output Operations Per Second), ensuring hardware investments are fully utilized.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "diamonds",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "link": "https://news.ycombinator.com/item?id=50975131",
+    "source": "Hacker News: Front Page",
+    "published": "2026-12-20T18:50:06+09:00",
+    "summary": "A solo developer has launched 'Canvas Browser,' an experimental macOS web browser built on an infinite canvas interface using Swift and Rust. Designed for deep research, it replaces traditional linear tabs with a spatial layout for tracking web exploration.",
+    "detail": "An independent developer has launched 'Canvas Browser,' an experimental macOS web browser that replaces traditional linear tabs with an infinite, two-dimensional spatial canvas. What happened is the release of a tool where users can open webpages side-by-side, zoom out to view a sprawling research trail, or enter a focus mode for standard browsing. It matters because it addresses a common pain point in knowledge work: the 'tab overload' dilemma, where users accumulate dozens of tabs and lose the context of how they arrived at a specific page. Background: Traditional web browsers have relied on linear tab strips since the late 1990s, despite significant changes in how people conduct research. Spatial interfaces, popularized by modern whiteboarding tools and infinite canvas apps, offer a visual alternative for organizing complex information hierarchies and non-linear thinking.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "Qualcomm Completes aiMotive Acquisition to Strengthen Snapdragon Ride Automated Driving Platform - The Fast Mode",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWm9uUUdJdjZhN0xnQ3lySzlZRGdLSnYtdGxJRjloYXFxb1N1OENCYjNscjFGOTU1NXZXdW9vSWlzMDNUNWR1Vkl1ckFieEJtOWJ2NVlRZGhzTld4ckdwUF9tR1h3dEZzVnVtYVNadlU2c29jTkZRbzlBNGZXMFRmbUl3OFBtZE8wWm9UNVhQWWV6eXJ4TENFVDIyU0M4RUFxSDNuOWhiZXk2QV91V015LUo1UVNmRzQ4d0czRW5HbXZCblVHRGtoSHFSZHZOd01WZXRlVlNBRk1kQ0hsRFNQVzEzS3Q1UQ?oc=5",
+    "source": "\"(acquires OR acquisition OR \"strategic investment\" OR \"invests in\" OR \"takes stake\" OR \"leads round\") (AI OR startup OR technology OR chip OR biotech) when:2d\" - Google News",
+    "published": "2026-12-21T07:56:32+09:00",
+    "summary": "Qualcomm has completed its acquisition of aiMotive to bolster its Snapdragon Ride automated driving platform. The integration aims to enhance Qualcomm's advanced driver-assistance systems and autonomous driving software capabilities.",
+    "detail": "Qualcomm has finalized its acquisition of aiMotive, a developer of advanced driving automation and driver-assistance software. What happened is the formal integration of aiMotive into Qualcomm's operations to bolster its Snapdragon Ride automotive platform. It matters because it positions Qualcomm to offer a more complete, competitive hardware-and-software stack to automakers developing autonomous vehicles. Background: The market for automotive chips and automated driving software is fiercely competitive, with tech giants and traditional semiconductor firms vying to supply automakers. By acquiring software expertise in perception, planning, and control, hardware manufacturers can reduce their reliance on third-party software and provide integrated, turnkey solutions for next-generation vehicles.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "source": "Hacker News: Front Page",
+    "published": "2026-12-21T04:52:05+09:00",
+    "summary": "A security vulnerability or data leak exposed a live feed of Google Gemini chat titles from multiple users. The discovery highlights privacy concerns regarding how AI chat histories and metadata are handled.",
+    "detail": "A security researcher publicly documented a vulnerability or exposure that allowed access to a live feed of Google Gemini chat titles belonging to other users. What happened is the publication of a write-up detailing how improper access controls or architectural flaws inadvertently broadcasted private user session metadata. It matters because chat titles often contain sensitive or personal queries, and exposing them highlights ongoing privacy and security challenges in consumer-facing generative AI platforms. Background: As companies rush to deploy conversational AI tools, managing user data privacy, session isolation, and API security remains a critical hurdle. Incidents like this underscore the risks associated with cloud-connected AI services where backend data leakage can inadvertently expose user history.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine - GOV.UK",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaWduN1JwYUc4aTg5bzZNV2Q4UlI0c0dGZXZTbzB5bW5FMFhCWTFQVEJ6bTJZZGZnNUI5SUdLVU9NSzFMb3J2X1RjczIycDk3MDNTaVJxTk9jZ3dBZXZfQlVyOHpuelRuVTAyY1o3N3VfZXJYQzNrdWpvOFdPUEJpaXJFNV9pZTNtZ2N0TUlkbENPQTdheTBnbFcxeTRFcjRuWGEwRmNpTkNuRHo5REo4M0VhWUtIa01vbUZtT0RTWU8?oc=5",
+    "source": "\"(acquires OR acquisition OR \"strategic investment\" OR \"invests in\" OR \"takes stake\" OR \"leads round\") (AI OR startup OR technology OR chip OR biotech) when:2d\" - Google News",
+    "published": "2026-12-21T03:59:37+09:00",
+    "summary": "The UK government is investing in sovereign AI infrastructure specifically to accelerate military innovation in collaboration with Ukraine. This initiative highlights the growing integration of domestic AI capabilities into defense technology.",
+    "detail": "The United Kingdom government has announced a strategic investment in sovereign artificial intelligence infrastructure dedicated to accelerating military innovation in partnership with Ukraine. What happened is the establishment of a formal initiative to build out secure, national AI capabilities tailored for defense applications. It matters because it highlights the growing role of AI in modern warfare, particularly in defense intelligence, logistics, and tactical decision-making. Background: 'Sovereign AI' refers to a nation's capability to produce and control its own AI infrastructure, data, and models without relying on foreign entities. Collaborating with Ukraine provides the UK with real-world operational insights into contemporary conflict dynamics, where software-defined defense systems and rapid technological adaptation are proving decisive on the battlefield.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "published": "2026-12-20T20:53:00+09:00",
+    "summary": "Microsoft announced plans to accelerate its transition to hybrid post-quantum cryptography, moving its target completion date from 2029 to the end of 2027. The shift aims to protect enterprise infrastructure against future quantum computing decryption threats.",
+    "detail": "Microsoft has accelerated its timeline for transitioning to hybrid cryptography, moving its completion target from 2029 to the end of 2027. This shift involves adopting algorithms designed to withstand attacks from future quantum computers, which are expected to possess the processing power to break current standard encryption methods like RSA and ECC. By implementing hybrid systems that combine traditional and post-quantum algorithms, Microsoft aims to protect sensitive data and infrastructure proactively before quantum technology reaches a level of maturity that threatens global cybersecurity.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+    "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "published": "2026-12-20T18:05:00+09:00",
+    "summary": "Ethereum core developers have scheduled protocol upgrades for the upcoming Hegótá fork intended to make user wallets quantum-safe without requiring manual fund migrations. This upgrade aims to safeguard user assets proactively against future quantum computing advancements.",
+    "detail": "Ethereum developers have scheduled two upgrades for the upcoming Hegótá fork next year aimed at making Ethereum wallets quantum-safe without requiring users to manually move their funds. As quantum computing advances, existing wallet signatures could become vulnerable to theft. The proposed upgrades introduce cryptographic defenses directly into the protocol architecture, allowing users to secure their assets against quantum threats seamlessly. This approach avoids the friction, gas costs, and security risks typically associated with migrations that require manual fund transfers by end-users.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+    "published": "2026-12-21T07:21:27+09:00",
+    "summary": "The United States Senate confirmed new regulatory nominees for both the Securities and Exchange Commission and the Commodity Futures Trading Commission. These officials will hold significant influence over the future framework of digital asset regulations in the U.S.",
+    "detail": "The U.S. Senate confirmed new nominees for leadership positions at the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC). These regulatory appointees will wield significant influence over the formulation and enforcement of rules governing digital assets, exchanges, and financial products in the United States. Their confirmation comes at a crucial time as regulators seek to establish clearer compliance frameworks for the cryptocurrency industry, balancing consumer protection with financial innovation.",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+    "source": "Decrypt",
+    "published": "2026-12-21T00:01:04+09:00",
+    "summary": "Blockchain intelligence reports indicate that North Korean threat actors utilize cross-chain bridges and automation to quickly drain stolen stablecoins from exchanges. However, improved freezing mechanisms and rapid law enforcement response have successfully locked down a larger share of illicitly obtained funds.",
+    "detail": "According to blockchain analytics firm Chainalysis, state-sponsored hackers from North Korea can now infiltrate and drain cryptocurrency exchanges in a matter of minutes by leveraging automated tools, cross-chain bridges, and coin mixers. However, the process of laundering and eventually cashing out those illicit funds remains significantly slower, often taking months. Law enforcement and exchanges have capitalized on this bottleneck by improving rapid-response freezes, which successfully intercepted and locked up a record share of stolen assets during an October hack on Binance.",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "economics",
+    "title": "Japan Raises Interest Rates to a 31-Year High: What It Means for the Yen Carry Trade - Finance Monthly",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tYmJ5Q0FBSXdUbmRxaXRaUUNqLUV5bnNETGlvWXRLTzRKX2xJTWRtelY2S2hZaVFSOFVzY0FfVmZMdGNmNlZOSjVKWThaQ3U0d0hUeTlmOElFeEdKLU9nNnJKc2dnR2dOTzk2VnRTVmxHZm94cFRQdw?oc=5",
+    "source": "\"global economy OR inflation OR interest rate OR GDP when:2d\" - Google News",
+    "published": "2026-12-20T20:26:00+09:00",
+    "summary": "Japan has raised its benchmark interest rate to a 31-year high, significantly impacting global currency dynamics and the yen carry trade. This decisive shift marks a major departure from decades of ultra-loose monetary policy.",
+    "detail": "The Bank of Japan raised its benchmark interest rate to roughly 0.5 percent, reaching a level not seen in 31 years. This move marks a definitive departure from the ultra-loose monetary policies, including negative interest rates, that the central bank maintained for decades to combat sluggish growth and deflation.\n\nThis policy shift directly impacts the \"yen carry trade,\" a popular global investment strategy where traders borrow cheap Japanese yen to invest in higher-yielding assets elsewhere, such as US stocks or emerging market bonds. As Japanese interest rates rise and the cost of borrowing yen increases, investors are unwinding these trades. This capital repatriation has caused volatility in global financial markets and strengthened the value of the yen against other major currencies.\n\nThe context lies in Japan's shifting economic landscape. After years of persistent deflation, Japan has finally experienced sustained wage growth and inflation that meets the central bank's target. While higher rates increase borrowing costs for domestic households and businesses, policymakers view the normalization of interest rates as a necessary step to secure stable, long-term economic health rather than relying on emergency stimulus measures.",
+    "score": 7.0,
+    "wow": false
+  }
+]
