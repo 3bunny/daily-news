@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "grade": "B+",
+  "note": "Today's briefing features high-impact breakthroughs in military tech and biotech, alongside significant regulatory and geopolitical moves in crypto and trade. While some secondary items lean speculative, the core headlines deliver genuinely notable global updates.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 5
+  },
+  "wow": 3,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 11,
+    "fail": 1,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=30275): Expecting value: line 224 column 16 (char 8437)"
+  }
+}
