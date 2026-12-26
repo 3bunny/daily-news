@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "grade": "A+",
+  "note": "Today's briefing features groundbreaking developments across every category, highlighted by major defense innovations, revolutionary materials science breakthroughs, and critical advancements in AI security.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 5,
+    "economics": 5
+  },
+  "wow": 9,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 11,
+    "fail": 1,
+    "last_error": "RuntimeError: JSON parse failed (finishReason=MAX_TOKENS, len=32849): Expecting property name enclosed in double quotes: line 720 column 20 (char 32849)"
+  }
+}
