@@ -1,0 +1,233 @@
+[
+  {
+    "topic": "military",
+    "title": "US Drone That Flaps Like a Crow Passes as Bird in Detection Test",
+    "link": "https://thedefensepost.com/2026/12/26/us-drone-that-flaps-like-a-crow-passes-as-bird-in-detection-test/",
+    "source": "The Defense Post",
+    "published": "2026-12-26T23:06:02+09:00",
+    "summary": "A US-developed flapping-wing drone successfully bypassed detection by registering as a bird on military-grade counter-drone sensors. The test highlights a significant identification blind spot in current anti-drone defense systems.",
+    "detail": "A US-developed drone that mimics the flapping-wing flight of a crow successfully bypassed counter-drone radar by registering as a biological bird during military-sponsored tests. Traditional radar and electronic detection systems are typically calibrated to spot fixed-wing aircraft or multi-rotor drones based on their specific speed, radar cross-section, and acoustic or vibrational signatures. Bio-mimetic drones exploit a vulnerability in these algorithms by blending into natural wildlife clutter. This development highlights a significant blind spot in current airspace security, as militaries and critical infrastructure operators increasingly rely on automated detection systems that struggle to distinguish between actual birds and small, stealthy reconnaissance or attack drones utilizing animal-like propulsion.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "military",
+    "title": "Smart Glasses Let Shore Experts Help Fix US Warship at Sea",
+    "link": "https://thedefensepost.com/2026/12/26/smart-glasses-let-shore-experts-help-fix-us-warship-at-sea/",
+    "source": "The Defense Post",
+    "published": "2026-12-26T23:06:02+09:00",
+    "summary": "The US Navy is utilizing smart glasses to connect deployed sailors with shore-based engineering experts for real-time maintenance assistance. This technology allows remote specialists to guide technicians through complex combat system repairs at sea.",
+    "detail": "The US Navy has begun utilizing augmented reality smart glasses to allow deployed warships at sea to connect directly with specialized engineering experts located onshore. Traditionally, repairing complex combat systems during a deployment required either flying a specialist to the ship—often taking days or weeks depending on the vessel's location—or relying on voice-only communication and manuals. Smart glasses enable shore-based technicians to see a live video feed from the perspective of the sailor performing the maintenance, allowing them to overlay digital instructions, diagrams, and step-by-step visual guidance in real time. This capability drastically reduces repair times, minimizes equipment downtime, and enhances the operational readiness of naval forces operating far from domestic shipyards.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "military",
+    "title": "China’s Liaoning Carrier Group Returns After Record Two-Month Deployment",
+    "link": "https://thedefensepost.com/2026/12/26/chinas-liaoning-carrier-group-returns-after-record-two-month-deployment/",
+    "source": "The Defense Post",
+    "published": "2026-12-26T23:39:02+09:00",
+    "summary": "China's aircraft carrier Liaoning returned to port following a record deployment lasting over two months without a port call. This extended mission demonstrates an increase in Beijing's sustained blue-water carrier operational capability.",
+    "detail": "China's aircraft carrier Liaoning and its accompanying strike group recently returned to port following a deployment lasting over two months without making any intermediate port calls. This mission marks the longest continuous deployment recorded for the Liaoning group, demonstrating an important leap in the People's Liberation Army Navy's (PLAN) blue-water operational capabilities. Operating a carrier strike group far from home shores for extended periods requires sophisticated logistical support, including underway replenishment for fuel, food, and ordnance, as well as sustained maintenance management at sea. By pushing the duration of these deployments, China is signaling its growing ability to project sustained military power and establish a persistent naval presence further into the Western Pacific.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "military",
+    "title": "Russia Launches Military Satellite on Soyuz-2.1b Rocket From Plesetsk",
+    "link": "https://thedefensepost.com/2026/12/26/russia-launches-military-satellite-on-soyuz-2-1b-rocket-from-plesetsk/",
+    "source": "The Defense Post",
+    "published": "2026-12-26T23:39:02+09:00",
+    "summary": "Russia successfully launched a Soyuz-2.1b rocket from the Plesetsk Cosmodrome carrying a payload for the Defense Ministry. Independent analysts assess the spacecraft to be a missile early warning satellite.",
+    "detail": "Russia successfully launched a Soyuz-2.1b rocket carrying a military payload from the Plesetsk Cosmodrome, with independent analysts identifying the spacecraft as part of Russia's network of missile early warning satellites. These satellites are designed to detect the infrared signatures of newly launched ballistic missiles, providing strategic warning to military command and control structures. The launch underscores the ongoing modernization of Russia's strategic defense infrastructure amid broader geopolitical tensions. The Soyuz-2.1b is a reliable, medium-to-heavy lift workhorse in the Russian space program, frequently utilized for deploying both civilian navigation systems and classified military payloads into various orbits.",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "Coin-sized helicopter can lift more than four times its weight",
+    "link": "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-27T09:03:00+09:00",
+    "summary": "Researchers in the United States have developed a coin-sized micro-helicopter, weighing about as much as a paper clip, capable of generating enough lift to carry payloads more than four times its own weight. This technological advance in miniaturization could pave the way for insect-scale micro-drones with practical applications.",
+    "detail": "Engineers at the University of Washington have developed a micro-helicopter, weighing about as much as a standard paper clip, capable of lifting payloads over four times its own weight. This technological leap in miniaturization draws inspiration from the mechanics of flying insects, combining ultra-lightweight materials and specialized propulsion systems. While traditional drones struggle with extreme scaling down due to power-to-weight ratios, this design opens new possibilities for untethered micro-robotics. Potential applications include navigating tight spaces for search-and-rescue operations, pollinating crops artificially, or inspecting hazardous industrial machinery without human risk.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "business",
+    "title": "Pill to treat radioactive poisoning passes first human trial",
+    "link": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-26T09:03:00+09:00",
+    "summary": "A newly developed oral medication designed to treat radioactive poisoning has successfully completed its first human clinical trial. Developed by researchers connected to the University of Michigan, the pill aims to mitigate internal radiation damage following contamination.",
+    "detail": "Researchers at the University of Michigan have successfully completed the first human safety trial for a new oral medication designed to treat acute radiation poisoning. Historically, treating radioactive contamination has relied on cumbersome intravenous chelation therapies or supportive care, which have limited effectiveness and difficult logistics during mass casualty events. The new pill aims to bind to radioactive isotopes inside the body and accelerate their excretion. This development is crucial for emergency preparedness, offering a practical pharmaceutical countermeasure for industrial accidents, radiological dispersal devices, or nuclear incidents.",
+    "score": 9.0,
+    "wow": true
+  },
+  {
+    "topic": "business",
+    "title": "Giant solar rock makes twice its energy needs to power thousands of homes",
+    "link": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/",
+    "source": "New Atlas: Technology-Science-Innovation-Outdoor News",
+    "published": "2026-12-26T21:03:00+09:00",
+    "summary": "Taiwan's state-owned power company has completed 'The Sun Rock,' a building entirely wrapped in 2,270 solar panels. The structure generates roughly one million kWh of electricity annually, producing double its own energy needs and feeding the surplus back into the grid.",
+    "detail": "Taiwan's state-owned power company, Taipower, has completed construction on a striking industrial building known as the 'Sun Rock.' The structure's exterior is completely clad in 2,270 solar panels, designed to generate approximately one million kilowatt-hours of electricity annually. This output is nearly double the building's own operational energy consumption, allowing the surplus to be fed back into the local power grid. The project highlights an architectural shift toward 'net-positive' buildings, where large industrial or commercial structures actively contribute to clean energy production rather than merely consuming it.",
+    "score": 8.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "source": "The Verge",
+    "published": "2026-12-26T21:00:00+09:00",
+    "summary": "Automotive reviews of upcoming European electric vehicles, such as BMW's 'Neue Klasse' iX3, highlight real-world driving ranges exceeding 430 miles. These models mark a significant technological leap in efficiency for luxury long-range EVs.",
+    "detail": "European automakers are rolling out advanced electric vehicles, such as BMW's upcoming 'Neue Klasse' platform and Mercedes-Benz offerings, featuring exceptional real-world driving ranges exceeding 400 miles on a single charge. This technological leap challenges established market leaders like Tesla by offering significantly greater efficiency and battery performance. However, questions remain regarding how these vehicles will be priced for international markets, particularly the United States, where import tariffs, local manufacturing incentives, and regulatory hurdles heavily influence EV adoption and retail costs.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "business",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch",
+    "published": "2026-12-27T06:30:32+09:00",
+    "summary": "North Korean state-linked hackers are reportedly utilizing artificial intelligence and advanced social engineering tactics to compromise cryptocurrency platforms. Reports indicate these threat actors successfully targeted employees at major exchanges prior to massive recent heists.",
+    "detail": "Security reports indicate that state-sponsored hackers from North Korea are increasingly utilizing artificial intelligence and sophisticated social engineering tactics to compromise cryptocurrency platforms and personnel. By automating elements of phishing, credential harvesting, and fraudulent identity creation, these threat actors have scaled up their cyberattacks, targeting employees at major exchanges like Binance. These illicit digital heists serve as a primary funding mechanism for the North Korean regime, bypassing severe international economic sanctions through decentralized and hard-to-trace cryptocurrency networks.",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "diamonds",
+    "title": "Fast Touch Processing via Tactile Token Pruning",
+    "link": "https://arxiv.org/abs/2612.40345",
+    "source": "cs.AI updates on arXiv.org",
+    "published": "2026-12-26T14:00:00+09:00",
+    "summary": "arXiv:2612.40345v1 Announce Type: new Abstract: Vision Transformers (ViTs) are increasingly used for processing touch. A standard ViT processes an image as a sequence of patch tokens; however, not every patch contains useful tactile information. This motivates our work: can we accelerate ViTs by pruning uninformative …",
+    "detail": "Researchers have developed a method called Tactile Token Pruning (TTP) to make Vision Transformers (ViTs) process robotic touch data much faster. Vision Transformers break images down into small pieces called tokens for analysis. However, in tactile sensing, many patches of an image capture nothing—there is no contact with an object. TTP uses a baseline no-contact reference image and a statistical technique called Otsu's method to automatically filter out uninformative tokens before the data enters the heavy processing layers of the transformer. Tested across multiple model sizes and tasks, TTP successfully removes up to 88% of input tokens without hurting performance, cutting end-to-end latency significantly. When tested on an NVIDIA Jetson AGX Xavier hardware platform, it achieved a 3.5 times speedup on the largest ViT model. This breakthrough helps move robotic tactile processing toward a decentralized, real-time reality necessary for advanced physical manipulation.",
+    "score": 8.9,
+    "wow": true
+  },
+  {
+    "topic": "diamonds",
+    "title": "Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?",
+    "link": "https://arxiv.org/abs/2612.40478",
+    "source": "cs.AI updates on arXiv.org",
+    "published": "2026-12-26T14:00:00+09:00",
+    "summary": "arXiv:2612.40478v1 Announce Type: new Abstract: For a large language model, the source of uncertainty determines the appropriate response. An ambiguous prompt calls for a clarifying question, whereas missing knowledge calls for retrieval or abstention. In autoregressive generation, the model decides one token at a …",
+    "detail": "Standard large language models (LLMs) generate text one token at a time, making it difficult to immediately tell whether their internal uncertainty stems from missing facts or simply multiple valid ways to phrase an answer. Researchers are exploring diffusion large language models, which generate a full distribution over all text positions during every step of their denoising process, offering a window into how the model resolves uncertainty. This study investigates whether a model's 'denoising trajectory' reveals the root source of its uncertainty. The researchers built a benchmark called SOUL (Source-of-Uncertainty-Labels) containing over 16,000 prompts categorized into four distinct types of uncertainty. Testing four diffusion language models, they found that statistical signals embedded within the denoising trajectory do indeed contain source-specific information, paving the way for AI systems that can better recognize when to ask a clarifying question, look up missing facts, or admit they do not know.",
+    "score": 8.9,
+    "wow": true
+  },
+  {
+    "topic": "diamonds",
+    "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+    "link": "https://arxiv.org/abs/2612.40487",
+    "source": "cs.AI updates on arXiv.org",
+    "published": "2026-12-26T14:00:00+09:00",
+    "summary": "arXiv:2612.40487v1 Announce Type: new Abstract: An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected …",
+    "detail": "Autonomous AI agents often use external tools to solve complex workflows, sometimes deciding a task is impossible and stopping. Evaluating whether these stopping decisions are correct is challenging for human supervisors and data curators. This research explores 'terminal agents' in synthetic environments, using fine-tuned models and counterfactual analysis to audit successful agent trajectories offline. By altering a single unqueried tool response while preserving the logged logic, the researchers audited individual agent successes and uncovered cases where an agent reached a correct conclusion or refusal via flawed reasoning or missing crucial queries. The resulting framework provides data curators with a reliable method to review an agent's stopping behavior, identify missing diagnostic queries, and retain high-quality examples for future model training.",
+    "score": 8.9,
+    "wow": true
+  },
+  {
+    "topic": "diamonds",
+    "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+    "link": "https://arxiv.org/abs/2612.40619",
+    "source": "cs.AI updates on arXiv.org",
+    "published": "2026-12-26T14:00:00+09:00",
+    "summary": "arXiv:2612.40619v1 Announce Type: new Abstract: As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security, Agent Safety …",
+    "detail": "As AI agents gain autonomy to execute complex workflows, attention is shifting from malicious cyber threats to 'Agent Safety'—the non-adversarial risks that occur when an AI acts unsafely under completely benign user intentions. These risks do not stem from hackers or bad actors, but from inherent model limitations, poor tool handling, or misaligned execution pathways. To address this blind spot, researchers have introduced formal risk models to map out how benign triggers lead to unsafe actions. They created a task generation pipeline and launched NARA-Bench, the first risk-model-driven benchmark for non-adversarial AI agent risks, featuring 1,800 executable tasks across multiple tools and scenarios. This work provides developers with structured tools to evaluate and prevent accidental harms before deploying autonomous agents into real-world production environments.",
+    "score": 8.9,
+    "wow": true
+  },
+  {
+    "topic": "diamonds",
+    "title": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
+    "link": "https://arxiv.org/abs/2612.40817",
+    "source": "cs.AI updates on arXiv.org",
+    "published": "2026-12-26T14:00:00+09:00",
+    "summary": "arXiv:2612.40817v1 Announce Type: new Abstract: Large language models (LLMs) exhibit anchoring-like effects in negotiation, but do they open negotiations as humans do? And how do reasoning and anchoring warnings affect their behavior? We replicate and extend three published human negotiation experiments using eight …",
+    "detail": "Researchers compared how large language models (LLMs) and humans handle economic negotiations by replicating classic human negotiation experiments across more than 10,000 individual decisions and 8,640 live autonomous negotiations. While LLMs replicate many established human patterns—such as the correlation between opening offers and final agreements—their opening behaviors differ notably. When prompted to make the first move, LLMs often take much more ambitious positions than humans, yet in conversational settings, they frequently hesitate to state a specific price. The study also tested the impact of reasoning configurations and explicit warnings about anchoring bias, finding that while warnings altered opening strategies, they sometimes weakened the predictability linking early offers to final compromises. The findings offer practical insights into how AI agents might behave when deployed as autonomous economic negotiators.",
+    "score": 8.9,
+    "wow": true
+  },
+  {
+    "topic": "crypto",
+    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "source": "Decrypt",
+    "published": "2026-12-27T02:01:03+09:00",
+    "summary": "Ripple secured a federal banking charter, a Moody's credit rating, and expanded business ties with Robinhood during 2026. Despite these structural achievements, the XRP token experienced a significant 79% price drawdown.",
+    "detail": "Despite achieving significant institutional milestones—such as securing a federal bank charter, earning a credit rating from Moody's, and capturing Robinhood's business—Ripple's native token XRP suffered a severe 79% market drawdown over the course of the year. The contrast highlights a recurring divergence in crypto markets: institutional adoption and regulatory integration do not automatically translate to short-term token price appreciation. The federal bank charter allows Ripple to operate with greater institutional legitimacy and expand its financial services offerings, yet retail and speculative sentiment ultimately drove XRP prices below the $1 threshold as broader market dynamics and tokenomics weighed on valuation.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "crypto",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph.com News",
+    "published": "2026-12-26T06:50:46+09:00",
+    "summary": "Lido validator operator Launchnodes is shutting down its Ethereum validation infrastructure following a security breach. Onchain analytics indicate that affected validators holding $289 million in Ether halted operations days before the incident was publicly disclosed.",
+    "detail": "Launchnodes, a node operator for the liquid staking protocol Lido, began exiting its Ethereum validators following a security breach. On-chain analysis revealed that validators controlling approximately $289 million worth of Ether ceased operations up to two days before the incident was publicly acknowledged by Lido. The event highlights systemic risks within decentralized finance (DeFi) staking protocols, where third-party node operators manage significant portions of pooled user funds. While Lido's decentralized architecture prevents catastrophic single-point failures, unexpected validator dropouts underscore the critical importance of rapid incident response, transparent communication, and robust infrastructure security in safeguarding user assets.",
+    "score": 7.0,
+    "wow": false
+  },
+  {
+    "topic": "economics",
+    "title": "How New Zealand’s Māori Tribes Manage Billions in Wealth",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-26/how-new-zealand-s-maori-tribes-manage-billions-in-wealth-video",
+    "source": "Bloomberg Economics",
+    "published": "2026-12-26T23:00:15+09:00",
+    "summary": "New Zealand's indigenous Māori tribes, holding billions in settlement funds from historical grievances, are increasingly leveraging their capital for major domestic and international investments.",
+    "detail": "",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "economics",
+    "title": "The Latest Luxury on the Slopes: Snow Made From Wastewater - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOF9JYm9NYWIzQ05ndWNodV8xRHV4VGxkOVQ2cHpKOVFfajJ6eENSNk90S0lqMXNWWmZxeVRtTEh4a0F2YmFhdTEwaWloZmxKcDR0R05wbFpLWXdyQl9ncjhFS09ZOEsxN09hakk0WjVxNktKT01EOEJoSkMyLVY5UTUyUTh2QVBLWHB0QnA2M0RTM2NyOGlGX3EtWWl4ODJBcXhfRFR0SW1YMW9zMzlUWA?oc=5",
+    "source": "\"site:bloomberg.com economics\" - Google News",
+    "published": "2026-12-26T22:00:29+09:00",
+    "summary": "Ski resorts are adopting a new sustainability and luxury trend by manufacturing snow directly from treated wastewater to combat warming winters.",
+    "detail": "",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "economics",
+    "title": "How New Zealand’s Māori Turned Reparations Into Generational Wealth - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkRRcFJBOGRXSkR5RkFoVFh1Z09uRHpheHBpX3JoanVNZnFWTC00cTNKVXB0QWxnU2JrWndZTDNXT0tCeWdoWHJOYmRuNTNMUnQyWXZMUnRoekVtbzN5dUxHcWk5UGY2UjRBLW1OTnJVU2Y2QjRyNjZ5eGtsN2Y1ZElhcTdrdFNaOGtVdDRFeUpCRVpDT1cwWXBGZXNMUUFXQXBEUkFidnZiUXdfWjdYSEdKalJWVW5qNFV4MnVNLWU?oc=5",
+    "source": "\"site:bloomberg.com economics\" - Google News",
+    "published": "2026-12-26T14:01:00+09:00",
+    "summary": "New Zealand's Māori tribes have successfully transformed historical government reparations and settlement funds into large-scale generational wealth and institutional investment portfolios.",
+    "detail": "",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "economics",
+    "title": "Mexico’s drive to build a chip sector on back of AI boom",
+    "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+    "source": "Global Economy",
+    "published": "2026-12-26T14:00:10+09:00",
+    "summary": "Mexico is leveraging US infrastructure spending and the global artificial intelligence boom to expand its domestic technology exports and build a robust semiconductor chip sector.",
+    "detail": "",
+    "score": 6.0,
+    "wow": false
+  },
+  {
+    "topic": "economics",
+    "title": "El Niño could cost global economy $17.6-T over 6 years - Philippine News Agency",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLVhYZEhjV1RjS2VETnBiMGsyX0E3ZkxnZmRFVFNIdmU2QmdTZThfRTJPa2lsSWFOUjRfaEZZOTgyUkVwQWxFYmFOR2RHbXB3YWZfaGotbzlMZVVjR1dmZ19wSl9jVjBuc09pTVo4aFlnNUlvUXNmUVBHcjRTUjk5NXQ1WUZ0U0RxY1Jn?oc=5",
+    "source": "\"global economy OR inflation OR interest rate OR GDP when:2d\" - Google News",
+    "published": "2026-12-26T12:53:04+09:00",
+    "summary": "A new research estimate indicates that recurring El Niño weather phenomena could impose cumulative losses of up to $17.6 trillion on the global economy over a six-year period.",
+    "detail": "",
+    "score": 6.0,
+    "wow": false
+  }
+]
