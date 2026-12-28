@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "grade": "B+",
+  "note": "Today's briefing features strong, highly notable developments across military defense tech and cutting-edge hardware, though crypto coverage remains thin.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 1,
+    "economics": 5
+  },
+  "wow": 3,
+  "source_suggestions": [
+    "Crypto & Blockchain: CoinDesk -> https://www.coindesk.com/arc/outlets/rss/",
+    "Crypto & Blockchain: CoinTelegraph -> https://cointelegraph.com/rss",
+    "Crypto & Blockchain: Decrypt -> https://decrypt.co/feed"
+  ],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 13,
+    "fail": 0,
+    "last_error": null
+  }
+}
