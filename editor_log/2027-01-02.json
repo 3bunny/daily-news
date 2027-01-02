@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "grade": "A",
+  "note": "Today's briefing delivers high-impact developments, led by major military escalations involving the US and Iran alongside significant trade tensions with Canada. The inclusion of groundbreaking sustainability and tech innovations rounds out a robust, highly newsworthy edition.",
+  "counts": {
+    "military": 5,
+    "business": 5,
+    "diamonds": 5,
+    "crypto": 3,
+    "economics": 5
+  },
+  "wow": 2,
+  "source_suggestions": [],
+  "sources_added": [],
+  "used_llm": true,
+  "gemini_health": {
+    "key_present": true,
+    "working": true,
+    "detail": "Gemini responded correctly."
+  },
+  "gemini_calls": {
+    "ok": 12,
+    "fail": 0,
+    "last_error": null
+  }
+}
